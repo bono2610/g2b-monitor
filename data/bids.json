@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:59+09:00",
+ "updated": "2026-12-01T19:15+09:00",
  "keywords": [
   "인공지능",
   "AI",
@@ -118,30 +118,1846 @@
   "dedup": "공고명(공백 정리·재공고 표시 제거)+수요기관이 같거나 공고번호가 같으면 1건. 낙찰 결과 있는 공고 우선, 없으면 최신 공고일"
  },
  "stats": {
-  "total": 1977,
-  "addedThisRun": 20,
-  "awardsLinked": 1,
+  "total": 2039,
+  "addedThisRun": 91,
+  "awardsLinked": 16,
   "excluded": 0,
-  "beforeDedup": 3029,
-  "afterDedup": 1977
+  "beforeDedup": 3120,
+  "afterDedup": 2039
  },
  "errors": [],
  "items": [
   {
-   "id": "R26BK01864469-000",
-   "no": "R26BK01864469",
+   "id": "R26BK01870535-000",
+   "no": "R26BK01870535",
    "ord": "000",
+   "type": "용역",
+   "title": "2027년 전북 빅데이터 허브 및 기관공유시스템 운영 유지보수(긴급)",
+   "org": "전북특별자치도",
+   "demand": "전북특별자치도",
+   "region": "전북",
+   "noticeDt": "2026-12-01 18:22:46",
+   "closeDt": "2026-12-14 18:00:00",
+   "budget": 75610000,
+   "estPrice": 68736363,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870535&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "빅데이터"
+   ],
+   "award": null,
+   "kind": "지자체",
+   "field": "유지보수·운영",
+   "dupIds": [
+    "R26BK01870535-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01869137-000",
+   "no": "R26BK01869137",
+   "ord": "000",
+   "type": "물품",
+   "title": "경기북부어린이박물관 상설전시(공룡숲)AI 활용 전시콘텐츠 구축 물품 구입",
+   "org": "(재)경기문화재단 경기북부어린이박물관",
+   "demand": "(재)경기문화재단 경기북부어린이박물관",
+   "region": "경기",
+   "noticeDt": "2026-12-01 18:02:17",
+   "closeDt": "2026-12-08 12:00:00",
+   "budget": 20000000,
+   "estPrice": 18181818,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869137&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "공공기관·출자출연",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01869137-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01870719-000",
+   "no": "R26BK01870719",
+   "ord": "000",
+   "type": "용역",
+   "title": "AI 대전환 시대, 시민의 삶을 바꾸는 서울형 AI도시정책 및 제도혁신방안 연구",
+   "org": "서울특별시 의회사무처",
+   "demand": "서울특별시 의회사무처",
+   "region": "서울",
+   "noticeDt": "2026-12-01 17:48:50",
+   "closeDt": "2026-12-14 15:00:00",
+   "budget": 40000000,
+   "estPrice": 36363636,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870719&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "지자체",
+   "field": "감리·컨설팅·연구",
+   "dupIds": [
+    "R26BK01870719-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01870740-000",
+   "no": "R26BK01870740",
+   "ord": "000",
+   "type": "물품",
+   "title": "고성능 AI 교육용 시스템",
+   "org": "광주과학기술원",
+   "demand": "광주과학기술원",
+   "region": "전남광주",
+   "noticeDt": "2026-12-01 17:43:57",
+   "closeDt": "2026-12-09 10:00:00",
+   "budget": 191057900,
+   "estPrice": 173689000,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870740&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01870740-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01869466-000",
+   "no": "R26BK01869466",
+   "ord": "000",
+   "type": "물품",
+   "title": "노트북컴퓨터(사무용 노트북 HP 프로북 4 16 G1i AI D4CW9PT WIN11 32GB램 (SSD 1TB))",
+   "org": "광운대학교 산학협력단",
+   "demand": "광운대학교 산학협력단",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 17:20:25",
+   "closeDt": "",
+   "budget": 1664420,
+   "estPrice": 1513109,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869466&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "장비·물품 구매",
+   "dupIds": [
+    "R26BK01869466-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01870161-000",
+   "no": "R26BK01870161",
+   "ord": "000",
+   "type": "용역",
+   "title": "「경기도 피지컬 AI 확산센터 디자인 설계 및 조성 공사」 용역",
+   "org": "주식회사 오픈놀",
+   "demand": "주식회사 오픈놀",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 17:04:05",
+   "closeDt": "2026-12-14 10:00:00",
+   "budget": 561000000,
+   "estPrice": 510000000,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870161&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "기타",
+   "field": "기타",
+   "dupIds": [
+    "R26BK01870161-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01868486-000",
+   "no": "R26BK01868486",
+   "ord": "000",
+   "type": "물품",
+   "title": "대규모 언어모델(LLM) 데이터 학습 및 고성능 연산을 위한 GPU 연산 서버 구매",
+   "org": "조달청 제주지방조달청",
+   "demand": "제주대학교 산학협력단",
+   "region": "제주",
+   "noticeDt": "2026-12-01 16:50:13",
+   "closeDt": "2026-12-15 10:00:00",
+   "budget": 200547420,
+   "estPrice": 180661000,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868486&bidPbancOrd=000",
+   "firstSeen": "2026-11-18",
+   "keywords": [
+    "LLM"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "생성형AI·LLM",
+   "dupIds": [
+    "R26BK01836286-000",
+    "R26BK01836286-001",
+    "R26BK01838477-000",
+    "R26BK01868486-000"
+   ],
+   "dups": 4
+  },
+  {
+   "id": "R26BK01841860-002",
+   "no": "R26BK01841860",
+   "ord": "002",
+   "type": "용역",
+   "title": "한림대학교 동계 Hallym AI-powered Global Solve-A-Thon(HAIGS) 프로그램 운영 업체 선정",
+   "org": "한림대학교 산학협력단",
+   "demand": "한림대학교 산학협력단",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 16:45:15",
+   "closeDt": "2026-12-03 10:00:00",
+   "budget": 41000000,
+   "estPrice": 37272727,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841860&bidPbancOrd=002",
+   "firstSeen": "2026-11-20",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "기타",
+   "dupIds": [
+    "R26BK01841860-000",
+    "R26BK01841860-001",
+    "R26BK01841860-002"
+   ],
+   "dups": 3
+  },
+  {
+   "id": "R26BK01869973-000",
+   "no": "R26BK01869973",
+   "ord": "000",
+   "type": "용역",
+   "title": "AI기반 산업기술 R&D 전략기획 방법론 연구",
+   "org": "산업통상자원RnD전략기획단",
+   "demand": "산업통상자원RnD전략기획단",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 16:43:26",
+   "closeDt": "2026-12-14 11:00:00",
+   "budget": 199942945,
+   "estPrice": 181766314,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869973&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "기타",
+   "field": "감리·컨설팅·연구",
+   "dupIds": [
+    "R26BK01869973-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01869663-000",
+   "no": "R26BK01869663",
+   "ord": "000",
+   "type": "용역",
+   "title": "산업 고도화 설계를 위한 AI 협업 연구 및 PoC",
+   "org": "산업통상자원RnD전략기획단",
+   "demand": "산업통상자원RnD전략기획단",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 16:41:05",
+   "closeDt": "2026-12-14 11:00:00",
+   "budget": 209500000,
+   "estPrice": 190454545,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869663&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "기타",
+   "field": "감리·컨설팅·연구",
+   "dupIds": [
+    "R26BK01869663-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01868431-000",
+   "no": "R26BK01868431",
+   "ord": "000",
+   "type": "용역",
+   "title": "피지컬AI 데이터 공동활용 플랫폼 구축 용역",
+   "org": "서울대학교 로보틱스연구소",
+   "demand": "서울대학교 로보틱스연구소",
+   "region": "서울",
+   "noticeDt": "2026-12-01 16:39:27",
+   "closeDt": "2026-12-14 17:00:00",
+   "budget": 93500000,
+   "estPrice": 85000000,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868431&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "데이터·빅데이터",
+   "dupIds": [
+    "R26BK01868431-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01868298-000",
+   "no": "R26BK01868298",
+   "ord": "000",
+   "type": "물품",
+   "title": "[AID] 대학 신규 AID사업 대비 고성능 AI/DX 실습 장비 도입 및 구축",
+   "org": "경복대학산학협력단",
+   "demand": "경복대학산학협력단",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 16:29:50",
+   "closeDt": "2026-12-07 10:00:00",
+   "budget": 372900000,
+   "estPrice": 339000000,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868298&bidPbancOrd=000",
+   "firstSeen": "2026-11-24",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "플랫폼·시스템 구축",
+   "dupIds": [
+    "R26BK01848281-000",
+    "R26BK01868298-000"
+   ],
+   "dups": 2
+  },
+  {
+   "id": "R26BK01869661-000",
+   "no": "R26BK01869661",
+   "ord": "000",
+   "type": "물품",
+   "title": "2027학년도 중등 SW AI교육 인정교과서 인쇄 제작 납품 관리",
+   "org": "한국과학창의재단",
+   "demand": "한국과학창의재단",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 16:27:29",
+   "closeDt": "2026-12-09 10:00:00",
+   "budget": 400000000,
+   "estPrice": 363636364,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869661&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "공공기관·출자출연",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01869661-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01869882-000",
+   "no": "R26BK01869882",
+   "ord": "000",
+   "type": "용역",
+   "title": "차량 탑재형 엣지 AI 단말 케이스·센서탑재체 설계 및 50 세트 제작 용역",
+   "org": "주식회사 티아이랩",
+   "demand": "주식회사 티아이랩",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 16:20:40",
+   "closeDt": "2026-12-14 10:00:00",
+   "budget": 118250000,
+   "estPrice": 107500000,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869882&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "기타",
+   "field": "기타",
+   "dupIds": [
+    "R26BK01869882-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01868036-000",
+   "no": "R26BK01868036",
+   "ord": "000",
+   "type": "물품",
+   "title": "AI 교육 실습용 고성능 GPU 서버 구매",
+   "org": "충북대학교산학협력단",
+   "demand": "충북대학교산학협력단",
+   "region": "충북",
+   "noticeDt": "2026-12-01 15:57:07",
+   "closeDt": "2026-12-14 10:00:00",
+   "budget": 59980000,
+   "estPrice": 54527273,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868036&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01868036-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01869775-000",
+   "no": "R26BK01869775",
+   "ord": "000",
+   "type": "용역",
+   "title": "순천향대학교 AI의료융합데이터센터 플랫폼 구축 사업(재공고)",
+   "org": "순천향대학교",
+   "demand": "순천향대학교",
+   "region": "충남",
+   "noticeDt": "2026-12-01 15:37:04",
+   "closeDt": "2026-12-02 10:00:00",
+   "budget": 596200000,
+   "estPrice": 542000000,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869775&bidPbancOrd=000",
+   "firstSeen": "2026-11-05",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "데이터·빅데이터",
+   "dupIds": [
+    "R26BK01756453-000",
+    "R26BK01832626-000",
+    "R26BK01869775-000"
+   ],
+   "dups": 3
+  },
+  {
+   "id": "R26BK01869742-000",
+   "no": "R26BK01869742",
+   "ord": "000",
+   "type": "물품",
+   "title": "InfraScan AI 이동형 드론 통제소 제작 구매",
+   "org": "에스큐엔지니어링(주)",
+   "demand": "에스큐엔지니어링(주)",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 15:36:52",
+   "closeDt": "2026-12-14 14:00:00",
+   "budget": 121000000,
+   "estPrice": 110000000,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869742&bidPbancOrd=000",
+   "firstSeen": "2026-11-21",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "기타",
+   "field": "장비·물품 구매",
+   "dupIds": [
+    "R26BK01844628-000",
+    "R26BK01869742-000"
+   ],
+   "dups": 2
+  },
+  {
+   "id": "R26BK01869657-000",
+   "no": "R26BK01869657",
+   "ord": "000",
+   "type": "물품",
+   "title": "판교지사 가압장 CCTV AI서버 구매",
+   "org": "한국지역난방공사 판교지사",
+   "demand": "한국지역난방공사 판교지사",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 15:12:57",
+   "closeDt": "2026-12-01 19:00:00",
+   "budget": 10891100,
+   "estPrice": 9901000,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869657&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "공공기관·출자출연",
+   "field": "영상·CCTV 분석",
+   "dupIds": [
+    "R26BK01869657-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01869356-000",
+   "no": "R26BK01869356",
+   "ord": "000",
+   "type": "용역",
+   "title": "시뮬레이션 AI 기반 열공정 합성데이터 생성 파이프라인 기초 설계 및 프로토타입 개발 용역",
+   "org": "한국생산기술연구원",
+   "demand": "한국생산기술연구원",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 14:32:37",
+   "closeDt": "2026-12-14 12:00:00",
+   "budget": 115000000,
+   "estPrice": 104545455,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869356&bidPbancOrd=000",
+   "firstSeen": "2026-11-05",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "데이터·빅데이터",
+   "dupIds": [
+    "R26BK01784712-000",
+    "R26BK01823988-000",
+    "R26BK01869356-000"
+   ],
+   "dups": 3
+  },
+  {
+   "id": "R26BK01869209-000",
+   "no": "R26BK01869209",
+   "ord": "000",
+   "type": "용역",
+   "title": "2027년 빅데이터 시스템 통합 유지관리 용역",
+   "org": "제주특별자치도",
+   "demand": "제주특별자치도",
+   "region": "제주",
+   "noticeDt": "2026-12-01 14:14:31",
+   "closeDt": "",
+   "budget": 239220000,
+   "estPrice": 217472727,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869209&bidPbancOrd=000",
+   "firstSeen": "2026-11-18",
+   "keywords": [
+    "빅데이터"
+   ],
+   "award": null,
+   "kind": "지자체",
+   "field": "유지보수·운영",
+   "dupIds": [
+    "R26BK01837152-000",
+    "R26BK01869209-000"
+   ],
+   "dups": 2
+  },
+  {
+   "id": "R26BK01869053-000",
+   "no": "R26BK01869053",
+   "ord": "000",
+   "type": "용역",
+   "title": "VLA 기반 AI 로봇 자율작업 알고리즘 성능검증 연구",
+   "org": "한국산업기술시험원",
+   "demand": "한국산업기술시험원",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 14:05:16",
+   "closeDt": "2026-12-14 10:00:00",
+   "budget": 89650000,
+   "estPrice": 81500000,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869053&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "공공기관·출자출연",
+   "field": "감리·컨설팅·연구",
+   "dupIds": [
+    "R26BK01869053-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01868796-000",
+   "no": "R26BK01868796",
+   "ord": "000",
+   "type": "용역",
+   "title": "(긴급)2027년 빅데이터 통합플랫폼 운영 및 유지관리 용역",
+   "org": "대구광역시",
+   "demand": "대구광역시",
+   "region": "대구",
+   "noticeDt": "2026-12-01 14:04:34",
+   "closeDt": "2026-12-15 10:00:00",
+   "budget": 199960000,
+   "estPrice": 181781818,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868796&bidPbancOrd=000",
+   "firstSeen": "2026-11-20",
+   "keywords": [
+    "빅데이터"
+   ],
+   "award": null,
+   "kind": "지자체",
+   "field": "유지보수·운영",
+   "dupIds": [
+    "R26BK01841479-000",
+    "R26BK01868796-000"
+   ],
+   "dups": 2
+  },
+  {
+   "id": "R26BK01868936-000",
+   "no": "R26BK01868936",
+   "ord": "000",
+   "type": "용역",
+   "title": "(2단계) AI, 빅데이터 기반 기뢰전작전지원체계 구축사업",
+   "org": "국방부 국군재정관리단",
+   "demand": "국방부 국군재정관리단",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 13:49:39",
+   "closeDt": "2026-12-14 11:00:00",
+   "budget": 1556000000,
+   "estPrice": 1414545455,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868936&bidPbancOrd=000",
+   "firstSeen": "2026-11-19",
+   "keywords": [
+    "AI",
+    "빅데이터"
+   ],
+   "award": null,
+   "kind": "기타",
+   "field": "데이터·빅데이터",
+   "dupIds": [
+    "R26BK01839120-000",
+    "R26BK01868936-000"
+   ],
+   "dups": 2
+  },
+  {
+   "id": "R26BK01862701-001",
+   "no": "R26BK01862701",
+   "ord": "001",
+   "type": "물품",
+   "title": "[성장엔진 브랜드 단과대학  및 AI 거점대학 패키지] 항공우주공학과 우주환경 모사용 열진공 시험설비 구매",
+   "org": "조달청 부산지방조달청",
+   "demand": "부산대학교",
+   "region": "부산",
+   "noticeDt": "2026-12-01 13:39:05",
+   "closeDt": "2026-12-11 10:00:00",
+   "budget": 602925330,
+   "estPrice": 543700000,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862701&bidPbancOrd=001",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "장비·물품 구매",
+   "dupIds": [
+    "R26BK01862701-000",
+    "R26BK01862701-001"
+   ],
+   "dups": 2
+  },
+  {
+   "id": "R26BK01868919-000",
+   "no": "R26BK01868919",
+   "ord": "000",
+   "type": "용역",
+   "title": "2027년 홍성군 빅데이터 통합 플랫폼 유지보수 용역 제안서 제출 안내 재공고(협상에 의한 계약)",
+   "org": "충청남도 홍성군",
+   "demand": "충청남도 홍성군",
+   "region": "충남",
+   "noticeDt": "2026-12-01 13:35:54",
+   "closeDt": "",
+   "budget": 97510000,
+   "estPrice": 88645455,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868919&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "빅데이터"
+   ],
+   "award": null,
+   "kind": "지자체",
+   "field": "유지보수·운영",
+   "dupIds": [
+    "R26BK01868919-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01868132-000",
+   "no": "R26BK01868132",
+   "ord": "000",
+   "type": "물품",
+   "title": "[조달위탁]충주(정) 스마트(AI)정수장 설비인프라 개선",
+   "org": "조달청",
+   "demand": "한국수자원공사 한강권역부문 충주권지사",
+   "region": "충북",
+   "noticeDt": "2026-12-01 13:04:59",
+   "closeDt": "2026-12-02 11:00:00",
+   "budget": 599600250,
+   "estPrice": 540700000,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868132&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "공공기관·출자출연",
+   "field": "장비·물품 구매",
+   "dupIds": [
+    "R26BK01868132-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01868687-000",
+   "no": "R26BK01868687",
+   "ord": "000",
+   "type": "용역",
+   "title": "「2026년 앵커사업」성운대학교 AI플랫폼 시스템 구축 건",
+   "org": "성운대학교 산학협력단",
+   "demand": "성운대학교 산학협력단",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 12:08:29",
+   "closeDt": "",
+   "budget": 57200000,
+   "estPrice": 52000000,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868687&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "플랫폼·시스템 구축",
+   "dupIds": [
+    "R26BK01868687-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01864271-000",
+   "no": "R26BK01864271",
+   "ord": "000",
+   "type": "용역",
+   "title": "AI & AX 기술 역량 강화 재직자 교육 용역",
+   "org": "(사)경기산학융합원",
+   "demand": "(사)경기산학융합원",
+   "region": "경기",
+   "noticeDt": "2026-12-01 11:13:54",
+   "closeDt": "2026-12-14 10:00:00",
+   "budget": 80000000,
+   "estPrice": 72727273,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864271&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "공공기관·출자출연",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01864271-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01867477-000",
+   "no": "R26BK01867477",
+   "ord": "000",
+   "type": "물품",
+   "title": "2026년 실험실습기자재[컴퓨터공학과 AI기반 완성품검사장치(컴퓨터서버)] 구매",
+   "org": "국립창원대학교",
+   "demand": "국립창원대학교",
+   "region": "경남",
+   "noticeDt": "2026-12-01 11:13:38",
+   "closeDt": "2026-12-07 10:00:00",
+   "budget": 66308000,
+   "estPrice": 60280000,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867477&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "장비·물품 구매",
+   "dupIds": [
+    "R26BK01867477-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01868284-000",
+   "no": "R26BK01868284",
+   "ord": "000",
+   "type": "물품",
+   "title": "라인 AI 교육 플랫폼 UI 테스트용 모니터 구매",
+   "org": "한국과학기술정보연구원",
+   "demand": "한국과학기술정보연구원",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 10:53:55",
+   "closeDt": "2026-12-07 10:00:00",
+   "budget": 10300000,
+   "estPrice": 9363636,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868284&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01868284-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01868326-000",
+   "no": "R26BK01868326",
+   "ord": "000",
+   "type": "용역",
+   "title": "KAIST AI반도체 최고경영자과정 3기 국외연수",
+   "org": "한국과학기술원",
+   "demand": "한국과학기술원",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 10:50:41",
+   "closeDt": "",
+   "budget": 90000000,
+   "estPrice": 81818182,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868326&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01868326-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01868190-000",
+   "no": "R26BK01868190",
+   "ord": "000",
+   "type": "물품",
+   "title": "[2026 AID][AI·DX 시설 및 기자재확충] 연성대학교 AI Co-Creation Lab 네트워크 스위치 구입",
+   "org": "연성대학교 산학협력단",
+   "demand": "연성대학교 산학협력단",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 10:32:26",
+   "closeDt": "2026-12-09 10:00:00",
+   "budget": 60500000,
+   "estPrice": 55000000,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868190&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "장비·물품 구매",
+   "dupIds": [
+    "R26BK01868190-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01868162-000",
+   "no": "R26BK01868162",
+   "ord": "000",
+   "type": "물품",
+   "title": "온라인 AI 교육 플랫폼 UI 테스트용 PC 구매",
+   "org": "한국과학기술정보연구원",
+   "demand": "한국과학기술정보연구원",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 10:22:01",
+   "closeDt": "2026-12-07 10:00:00",
+   "budget": 13890000,
+   "estPrice": 12627273,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868162&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01868162-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01842163-000",
+   "no": "R26BK01842163",
+   "ord": "000",
+   "type": "용역",
+   "title": "국가통합바이오빅데이터구축사업 암 멀티오믹스 데이터 후향적 통합품질검증 용역",
+   "org": "조달청",
+   "demand": "한국생명공학연구원",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 10:01:24",
+   "closeDt": "2026-12-23 10:00:00",
+   "budget": 792707790,
+   "estPrice": 714928182,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01842163&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "빅데이터"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "데이터·빅데이터",
+   "dupIds": [
+    "R26BK01842163-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01867237-001",
+   "no": "R26BK01867237",
+   "ord": "001",
+   "type": "물품",
+   "title": "자율실험실 화학촉매 합성 실험 데이터 분석 및 연구지원 AI 에이전트 개발용 연구장비 구매",
+   "org": "국가과학기술연구회",
+   "demand": "국가과학기술연구회",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 09:03:41",
+   "closeDt": "2026-12-04 10:00:00",
+   "budget": 21406000,
+   "estPrice": 19460000,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867237&bidPbancOrd=001",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "감리·컨설팅·연구",
+   "dupIds": [
+    "R26BK01867185-000",
+    "R26BK01867185-001",
+    "R26BK01867237-000",
+    "R26BK01867237-001"
+   ],
+   "dups": 4
+  },
+  {
+   "id": "R26BK01867203-001",
+   "no": "R26BK01867203",
+   "ord": "001",
+   "type": "물품",
+   "title": "과학기술 연구데이터 AI-ready화 및 연구지원 AI 에이전트 개발을 위한 연구장비 구매",
+   "org": "국가과학기술연구회",
+   "demand": "국가과학기술연구회",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 09:02:45",
+   "closeDt": "2026-12-04 10:00:00",
+   "budget": 19822000,
+   "estPrice": 18020000,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867203&bidPbancOrd=001",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "감리·컨설팅·연구",
+   "dupIds": [
+    "R26BK01867203-000",
+    "R26BK01867203-001"
+   ],
+   "dups": 2
+  },
+  {
+   "id": "R26BK01866816-001",
+   "no": "R26BK01866816",
+   "ord": "001",
+   "type": "물품",
+   "title": "국가과학AI연구센터 핵융합 AI과학자 로컬 운영 테스트를 위한 연구장비 구매",
+   "org": "국가과학기술연구회",
+   "demand": "국가과학기술연구회",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-01 09:01:49",
+   "closeDt": "2026-12-04 10:00:00",
+   "budget": 21900000,
+   "estPrice": 19909091,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866816&bidPbancOrd=001",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "감리·컨설팅·연구",
+   "dupIds": [
+    "R26BK01866816-000",
+    "R26BK01866816-001"
+   ],
+   "dups": 2
+  },
+  {
+   "id": "R26BK01860784-001",
+   "no": "R26BK01860784",
+   "ord": "001",
+   "type": "물품",
+   "title": "반곡고등학교 피지컬AI거점학교 물품 구매 수의계약 견적서 제출 안내 공고(중기간제품)",
+   "org": "세종특별자치시교육청 반곡고등학교",
+   "demand": "세종특별자치시교육청 반곡고등학교",
+   "region": "세종",
+   "noticeDt": "2026-12-01 08:48:21",
+   "closeDt": "2026-12-04 10:00:00",
+   "budget": 29500000,
+   "estPrice": 26818182,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860784&bidPbancOrd=001",
+   "firstSeen": "2026-11-27",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "교육청·학교",
+   "field": "장비·물품 구매",
+   "dupIds": [
+    "R26BK01860784-000",
+    "R26BK01860784-001"
+   ],
+   "dups": 2
+  },
+  {
+   "id": "R26BK01867740-000",
+   "no": "R26BK01867740",
+   "ord": "000",
+   "type": "용역",
+   "title": "[인공지능부트캠프사업단] AI 해외교육 프로그램 용역(2차)",
+   "org": "대구가톨릭대학교 산학협력단",
+   "demand": "대구가톨릭대학교 산학협력단",
+   "region": "대구",
+   "noticeDt": "2026-12-01 08:48:09",
+   "closeDt": "",
+   "budget": 70810000,
+   "estPrice": 64372727,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867740&bidPbancOrd=000",
+   "firstSeen": "2026-11-19",
+   "keywords": [
+    "AI",
+    "인공지능"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01841560-000",
+    "R26BK01867740-000"
+   ],
+   "dups": 2
+  },
+  {
+   "id": "R26BK01860766-001",
+   "no": "R26BK01860766",
+   "ord": "001",
+   "type": "물품",
+   "title": "반곡고등학교 피지컬AI거점학교 물품 구매 수의계약 견적서 제출 안내 공고",
+   "org": "세종특별자치시교육청 반곡고등학교",
+   "demand": "세종특별자치시교육청 반곡고등학교",
+   "region": "세종",
+   "noticeDt": "2026-12-01 08:47:57",
+   "closeDt": "2026-12-04 10:00:00",
+   "budget": 69514000,
+   "estPrice": 63194545,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860766&bidPbancOrd=001",
+   "firstSeen": "2026-11-27",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "교육청·학교",
+   "field": "장비·물품 구매",
+   "dupIds": [
+    "R26BK01860766-000",
+    "R26BK01860766-001"
+   ],
+   "dups": 2
+  },
+  {
+   "id": "R26BK01857421-000",
+   "no": "R26BK01857421",
+   "ord": "000",
+   "type": "용역",
+   "title": "충남대학교 인재개발원 2027 글로벌 AI 기업탐방(중국) 프로그램",
+   "org": "충남대학교 인재개발원",
+   "demand": "충남대학교 인재개발원",
+   "region": "충남",
+   "noticeDt": "2026-12-01 08:27:54",
+   "closeDt": "2026-12-14 10:00:00",
+   "budget": 130000000,
+   "estPrice": 118181818,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857421&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "플랫폼·시스템 구축",
+   "dupIds": [
+    "R26BK01857421-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01867657-000",
+   "no": "R26BK01867657",
+   "ord": "000",
+   "type": "물품",
+   "title": "AI정밀검사(QMS) 통합 OCS 시뮬레이션 Cell 장비 구매",
+   "org": "(사)캠틱종합기술원",
+   "demand": "(사)캠틱종합기술원",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 22:57:20",
+   "closeDt": "2026-12-11 10:00:00",
+   "budget": 2600000000,
+   "estPrice": 2363636364,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867657&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "공공기관·출자출연",
+   "field": "장비·물품 구매",
+   "dupIds": [
+    "R26BK01867657-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01867627-000",
+   "no": "R26BK01867627",
+   "ord": "000",
+   "type": "용역",
+   "title": "2027년 공공의료 정보망·정책망  AI 기능 개선 및 운영·유지관리  용역 입찰 재공고",
+   "org": "국립중앙의료원",
+   "demand": "국립중앙의료원",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 22:16:44",
+   "closeDt": "2026-12-14 11:00:00",
+   "budget": 387988000,
+   "estPrice": 352716364,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867627&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "공공기관·출자출연",
+   "field": "유지보수·운영",
+   "dupIds": [
+    "R26BK01867627-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01862342-000",
+   "no": "R26BK01862342",
+   "ord": "000",
+   "type": "용역",
+   "title": "한성대학교 AI 기반 LMS 및 스마트자기관리시스템 통합플랫폼 구축 사업",
+   "org": "한성대학교",
+   "demand": "한성대학교",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 21:08:28",
+   "closeDt": "",
+   "budget": 592000000,
+   "estPrice": 538181818,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862342&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "플랫폼·시스템 구축",
+   "dupIds": [
+    "R26BK01862342-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01867422-000",
+   "no": "R26BK01867422",
+   "ord": "000",
+   "type": "용역",
+   "title": "[글로컬대학사업] 국방로봇웨어러블 전주기지원센터 국방 피지컬 AI 통합관제 S/W 연구개발 용역",
+   "org": "건양대학교 산학협력단",
+   "demand": "건양대학교 산학협력단",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 20:07:04",
+   "closeDt": "2026-12-11 10:00:00",
+   "budget": 121000000,
+   "estPrice": 110000000,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867422&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "감리·컨설팅·연구",
+   "dupIds": [
+    "R26BK01867422-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01867163-000",
+   "no": "R26BK01867163",
+   "ord": "000",
+   "type": "용역",
+   "title": "AI 데이터 기반 R&D 정보 분석·매칭 및 산학연협력 체계 구축을 위한「개방형 산학연 공유플랫폼 OCEAN+」기능 개발",
+   "org": "한국해양대학교 산학협력단",
+   "demand": "한국해양대학교 산학협력단",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 20:04:09",
+   "closeDt": "2026-12-11 10:00:00",
+   "budget": 104000000,
+   "estPrice": 94545455,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867163&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "데이터·빅데이터",
+   "dupIds": [
+    "R26BK01867163-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01867316-000",
+   "no": "R26BK01867316",
+   "ord": "000",
+   "type": "물품",
+   "title": "AI 스마트홈 GPU 서버 네트워크 장비(L3 스위치) 구매 및 설치",
+   "org": "엔에이치엔와플랫 주식회사",
+   "demand": "엔에이치엔와플랫 주식회사",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 19:28:40",
+   "closeDt": "2026-12-07 10:00:00",
+   "budget": 32311400,
+   "estPrice": 29374000,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867316&bidPbancOrd=000",
+   "firstSeen": "2026-11-18",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "기타",
+   "field": "장비·물품 구매",
+   "dupIds": [
+    "R26BK01837586-000",
+    "R26BK01867316-000"
+   ],
+   "dups": 2
+  },
+  {
+   "id": "R26BK01867266-000",
+   "no": "R26BK01867266",
+   "ord": "000",
+   "type": "용역",
+   "title": "교통빅데이터 AI 분석 및 스마트 교통안전 예방 서비스 제공 연구 용역",
+   "org": "한국교통안전공단",
+   "demand": "한국교통안전공단",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 19:06:13",
+   "closeDt": "2026-12-11 12:00:00",
+   "budget": 289254235,
+   "estPrice": 262958395,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867266&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI",
+    "빅데이터"
+   ],
+   "award": null,
+   "kind": "공공기관·출자출연",
+   "field": "감리·컨설팅·연구",
+   "dupIds": [
+    "R26BK01867266-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01866989-000",
+   "no": "R26BK01866989",
+   "ord": "000",
+   "type": "물품",
+   "title": "수산물 산지가공시설사업 인공지능 고감도 센서 X-RAY 이물질 검출기",
+   "org": "(주)세양물산",
+   "demand": "(주)세양물산",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 18:50:46",
+   "closeDt": "2026-12-08 11:00:00",
+   "budget": 128853000,
+   "estPrice": 117139091,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866989&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "인공지능"
+   ],
+   "award": null,
+   "kind": "기타",
+   "field": "장비·물품 구매",
+   "dupIds": [
+    "R26BK01866989-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01867098-000",
+   "no": "R26BK01867098",
+   "ord": "000",
+   "type": "용역",
+   "title": "[제주 인천 AWS 글로벌 AI Space 챌린지] 대회 및 교육운영 용역",
+   "org": "인하대학교 산학협력단",
+   "demand": "인하대학교 산학협력단",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 18:44:48",
+   "closeDt": "",
+   "budget": 40000000,
+   "estPrice": 36363636,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867098&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01867098-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01867044-000",
+   "no": "R26BK01867044",
+   "ord": "000",
+   "type": "용역",
+   "title": "전주시  AI 스마트빌리지(한옥마을) 구축 사업 입찰 공고(협상에의한계약)",
+   "org": "전북특별자치도 전주시",
+   "demand": "전북특별자치도 전주시",
+   "region": "전북",
+   "noticeDt": "2026-11-30 18:13:14",
+   "closeDt": "2026-12-11 17:00:00",
+   "budget": 2148986400,
+   "estPrice": 1953624000,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867044&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "지자체",
+   "field": "플랫폼·시스템 구축",
+   "dupIds": [
+    "R26BK01867044-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01867002-000",
+   "no": "R26BK01867002",
+   "ord": "000",
+   "type": "용역",
+   "title": "AI학습분석실 구축 설치 및 시운전",
+   "org": "한국기술교육대학교",
+   "demand": "한국기술교육대학교",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 17:53:01",
+   "closeDt": "2026-12-11 10:00:00",
+   "budget": 98900000,
+   "estPrice": 89909091,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867002&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "플랫폼·시스템 구축",
+   "dupIds": [
+    "R26BK01867002-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01866715-000",
+   "no": "R26BK01866715",
+   "ord": "000",
+   "type": "용역",
+   "title": "생성형 AI 이용자 참여플랫폼 시스템 유지보수 및 운영 지원",
+   "org": "사단법인 한국정보통신진흥협회",
+   "demand": "사단법인 한국정보통신진흥협회",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 17:45:18",
+   "closeDt": "",
+   "budget": 20000000,
+   "estPrice": 18181818,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866715&bidPbancOrd=000",
+   "firstSeen": "2026-11-18",
+   "keywords": [
+    "AI",
+    "생성형"
+   ],
+   "award": null,
+   "kind": "공공기관·출자출연",
+   "field": "유지보수·운영",
+   "dupIds": [
+    "R26BK01837136-000",
+    "R26BK01866715-000"
+   ],
+   "dups": 2
+  },
+  {
+   "id": "R26BK01866662-000",
+   "no": "R26BK01866662",
+   "ord": "000",
+   "type": "용역",
+   "title": "AI 민주정부 홍보 유튜브 콘텐츠 제작",
+   "org": "한국지능정보사회진흥원",
+   "demand": "한국지능정보사회진흥원",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 17:37:50",
+   "closeDt": "2026-12-11 10:00:00",
+   "budget": 109865401,
+   "estPrice": 99877638,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866662&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "공공기관·출자출연",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01866662-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01866918-000",
+   "no": "R26BK01866918",
+   "ord": "000",
+   "type": "용역",
+   "title": "한국형 병원 전 중증도 분류(Pre-KTAS) AI 영상 기반 인터랙티브 교육 콘텐츠 개발 용역",
+   "org": "국립중앙의료원",
+   "demand": "국립중앙의료원",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 17:35:37",
+   "closeDt": "2026-12-11 14:00:00",
+   "budget": 80000000,
+   "estPrice": 72727273,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866918&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "공공기관·출자출연",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01866918-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01865134-000",
+   "no": "R26BK01865134",
+   "ord": "000",
+   "type": "용역",
+   "title": "2027년 전북AI 평가시스템 및 디지털 디딤돌반, 디지털역량강화 교원 연수 위탁용역",
+   "org": "전북특별자치도교육청",
+   "demand": "전북특별자치도교육청",
+   "region": "전북",
+   "noticeDt": "2026-11-30 17:06:56",
+   "closeDt": "2026-12-11 10:00:00",
+   "budget": 169200000,
+   "estPrice": 153818182,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865134&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "교육청·학교",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01865134-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01866213-000",
+   "no": "R26BK01866213",
+   "ord": "000",
+   "type": "물품",
+   "title": "외국인 유학생 상담 AI 플랫폼 통합 데이터 인프라(H.W.) 구축",
+   "org": "대신대학교",
+   "demand": "대신대학교",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 17:03:31",
+   "closeDt": "2026-12-09 10:00:00",
+   "budget": 181500000,
+   "estPrice": 165000000,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866213&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "챗봇·민원상담",
+   "dupIds": [
+    "R26BK01866213-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01857483-000",
+   "no": "R26BK01857483",
+   "ord": "000",
+   "type": "물품",
+   "title": "효돈농협 감귤류 AI비파괴선별라인 물품제조 및 설치",
+   "org": "효돈농업협동조합",
+   "demand": "효돈농업협동조합",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 16:44:58",
+   "closeDt": "2026-12-11 17:00:00",
+   "budget": 5000000000,
+   "estPrice": 4545454545,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857483&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "기타",
+   "field": "장비·물품 구매",
+   "dupIds": [
+    "R26BK01857483-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01866558-000",
+   "no": "R26BK01866558",
+   "ord": "000",
+   "type": "용역",
+   "title": "앵커 사업 관련 AI 영화 창작 통합 프로그램 운영 용역",
+   "org": "제주한라대학교산학협력단",
+   "demand": "제주한라대학교산학협력단",
+   "region": "제주",
+   "noticeDt": "2026-11-30 16:43:44",
+   "closeDt": "",
+   "budget": 80000000,
+   "estPrice": 72727273,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866558&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "유지보수·운영",
+   "dupIds": [
+    "R26BK01866558-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01862525-000",
+   "no": "R26BK01862525",
+   "ord": "000",
+   "type": "용역",
+   "title": "AI 융합형 수산물 품질안전관리 시스템 구축 ISP",
+   "org": "해양수산부 국립수산물품질관리원",
+   "demand": "해양수산부 국립수산물품질관리원",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 16:35:18",
+   "closeDt": "2026-12-11 10:00:00",
+   "budget": 180000000,
+   "estPrice": 163636364,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862525&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "공공기관·출자출연",
+   "field": "감리·컨설팅·연구",
+   "dupIds": [
+    "R26BK01862525-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01866350-000",
+   "no": "R26BK01866350",
+   "ord": "000",
+   "type": "물품",
+   "title": "AAS 기반 제조데이터·디지털트윈 통합서버 구축 장비 구매",
+   "org": "(사)캠틱종합기술원",
+   "demand": "(사)캠틱종합기술원",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 16:27:50",
+   "closeDt": "2026-12-08 10:00:00",
+   "budget": 1200000000,
+   "estPrice": 1090909091,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866350&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "디지털트윈"
+   ],
+   "award": null,
+   "kind": "공공기관·출자출연",
+   "field": "디지털트윈",
+   "dupIds": [
+    "R26BK01866350-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01866360-000",
+   "no": "R26BK01866360",
+   "ord": "000",
+   "type": "용역",
+   "title": "온디바이스 형태의 AI 의사결정체계 개발 실증 사업",
+   "org": "국방부 국군재정관리단",
+   "demand": "전투지휘훈련단",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 16:26:56",
+   "closeDt": "2026-12-11 11:00:00",
+   "budget": 600000000,
+   "estPrice": 545454545,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866360&bidPbancOrd=000",
+   "firstSeen": "2026-11-24",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "기타",
+   "field": "플랫폼·시스템 구축",
+   "dupIds": [
+    "R26BK01851228-000",
+    "R26BK01851228-001",
+    "R26BK01866360-000"
+   ],
+   "dups": 3
+  },
+  {
+   "id": "R26BK01866488-000",
+   "no": "R26BK01866488",
+   "ord": "000",
+   "type": "물품",
+   "title": "생성형 AI API 이용 크레딧",
+   "org": "한국기술교육대학교",
+   "demand": "한국기술교육대학교",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 16:26:49",
+   "closeDt": "2026-12-08 10:00:00",
+   "budget": 95000000,
+   "estPrice": 86363636,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866488&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI",
+    "생성형"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "생성형AI·LLM",
+   "dupIds": [
+    "R26BK01866488-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01866462-000",
+   "no": "R26BK01866462",
+   "ord": "000",
+   "type": "물품",
+   "title": "전공분야 보수교육 AI 서비스 사용권(Claude)",
+   "org": "한국기술교육대학교",
+   "demand": "한국기술교육대학교",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 16:22:07",
+   "closeDt": "2026-12-08 10:00:00",
+   "budget": 54450000,
+   "estPrice": 49500000,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866462&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01866462-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01866381-000",
+   "no": "R26BK01866381",
+   "ord": "000",
+   "type": "용역",
+   "title": "[재공고] [앵커] 기업 수요 맞춤형 모빌리티 제조 R&D 연계 AI 융합 실증 프로젝트 용역 업체 선정",
+   "org": "조선이공대학교 산학협력단",
+   "demand": "조선이공대학교 산학협력단",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 16:10:09",
+   "closeDt": "",
+   "budget": 63000000,
+   "estPrice": 57272727,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866381&bidPbancOrd=000",
+   "firstSeen": "2026-11-13",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "기타",
+   "dupIds": [
+    "R26BK01823446-000",
+    "R26BK01866381-000"
+   ],
+   "dups": 2
+  },
+  {
+   "id": "R26BK01866195-000",
+   "no": "R26BK01866195",
+   "ord": "000",
+   "type": "용역",
+   "title": "2027년 생성형 AI 기반 업무지원 서비스 용역",
+   "org": "인천교통공사",
+   "demand": "인천교통공사",
+   "region": "인천",
+   "noticeDt": "2026-11-30 16:00:29",
+   "closeDt": "2026-12-04 10:00:00",
+   "budget": 60000000,
+   "estPrice": 54545455,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866195&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI",
+    "생성형"
+   ],
+   "award": null,
+   "kind": "공공기관·출자출연",
+   "field": "생성형AI·LLM",
+   "dupIds": [
+    "R26BK01866195-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01864469-001",
+   "no": "R26BK01864469",
+   "ord": "001",
    "type": "물품",
    "title": "앵커사업단 ULB+센터 전략산업 인센티브 과제 AI Care Lab 환경개선",
    "org": "위덕대학교산학협력단",
    "demand": "위덕대학교산학협력단",
    "region": "중앙·기타",
-   "noticeDt": "2026-11-30 11:55:53",
+   "noticeDt": "2026-11-30 15:58:59",
    "closeDt": "2026-12-11 14:00:00",
    "budget": 198000000,
    "estPrice": 180000000,
    "method": "제한경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864469&bidPbancOrd=000",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864469&bidPbancOrd=001",
    "firstSeen": "2026-11-30",
    "keywords": [
     "AI"
@@ -150,9 +1966,530 @@
    "kind": "대학·연구기관",
    "field": "장비·물품 구매",
    "dupIds": [
-    "R26BK01864469-000"
+    "R26BK01864469-000",
+    "R26BK01864469-001"
+   ],
+   "dups": 2
+  },
+  {
+   "id": "R26BK01866170-000",
+   "no": "R26BK01866170",
+   "ord": "000",
+   "type": "용역",
+   "title": "가공산업의 인공지능 전환 전망 및 사업화 전략 연구용역",
+   "org": "한국생산기술연구원",
+   "demand": "한국생산기술연구원",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 15:42:33",
+   "closeDt": "2026-12-11 12:00:00",
+   "budget": 19000000,
+   "estPrice": 17272727,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866170&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "인공지능"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "감리·컨설팅·연구",
+   "dupIds": [
+    "R26BK01866170-000"
    ],
    "dups": 1
+  },
+  {
+   "id": "R26BK01866084-000",
+   "no": "R26BK01866084",
+   "ord": "000",
+   "type": "용역",
+   "title": "화학단백체학 프로파일링 데이터 생산 및 인공지능을 활용한 구조 특징 예측 모델 최적화(수의시담)",
+   "org": "한국생명공학연구원",
+   "demand": "한국생명공학연구원",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 15:30:22",
+   "closeDt": "2026-11-30 18:00:00",
+   "budget": 100000000,
+   "estPrice": 90909091,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866084&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "인공지능"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "데이터·빅데이터",
+   "dupIds": [
+    "R26BK01866084-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01865834-000",
+   "no": "R26BK01865834",
+   "ord": "000",
+   "type": "물품",
+   "title": "[순천향대학교 산학협력단] 교육용 엣지 AI 개발 키트 구매",
+   "org": "순천향대학교 산학협력단",
+   "demand": "순천향대학교 산학협력단",
+   "region": "충남",
+   "noticeDt": "2026-11-30 15:05:34",
+   "closeDt": "2026-12-09 10:00:00",
+   "budget": 29400000,
+   "estPrice": 26727273,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865834&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01865834-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01852418-000",
+   "no": "R26BK01852418",
+   "ord": "000",
+   "type": "물품",
+   "title": "2026학년도 한국국방과학고등학교 국방 AI·SW교육 기자재 구입(조립식 컴퓨터 2종)",
+   "org": "강원특별자치도교육청 한국국방과학고등학교",
+   "demand": "강원특별자치도교육청 한국국방과학고등학교",
+   "region": "강원",
+   "noticeDt": "2026-11-30 15:04:43",
+   "closeDt": "2026-12-08 10:00:00",
+   "budget": 282676000,
+   "estPrice": 256978182,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01852418&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "교육청·학교",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01852418-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01865854-000",
+   "no": "R26BK01865854",
+   "ord": "000",
+   "type": "용역",
+   "title": "(재공고)AI 기반 금형 설계 자동화를 위한 학습 데이터 생성 체계 및 AICADCAECAD 인터페이스 개발",
+   "org": "한국생산기술연구원",
+   "demand": "한국생산기술연구원",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 15:02:23",
+   "closeDt": "2026-12-11 10:00:00",
+   "budget": 14960000,
+   "estPrice": 13600000,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865854&bidPbancOrd=000",
+   "firstSeen": "2026-11-19",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "RPA·업무자동화",
+   "dupIds": [
+    "R26BK01841377-000",
+    "R26BK01865854-000"
+   ],
+   "dups": 2
+  },
+  {
+   "id": "R26BK01865444-000",
+   "no": "R26BK01865444",
+   "ord": "000",
+   "type": "물품",
+   "title": "인공지능연구소 고성능 그래픽 처리 장치 구매",
+   "org": "한경국립대학교 안성캠퍼스 산학협력단",
+   "demand": "한경국립대학교 안성캠퍼스 산학협력단",
+   "region": "경기",
+   "noticeDt": "2026-11-30 14:23:29",
+   "closeDt": "2026-12-08 10:00:00",
+   "budget": 29410000,
+   "estPrice": 26736364,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865444&bidPbancOrd=000",
+   "firstSeen": "2026-11-05",
+   "keywords": [
+    "인공지능"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "감리·컨설팅·연구",
+   "dupIds": [
+    "R26BK01761509-000",
+    "R26BK01801975-000",
+    "R26BK01801975-001",
+    "R26BK01865444-000"
+   ],
+   "dups": 4
+  },
+  {
+   "id": "R26BK01865532-000",
+   "no": "R26BK01865532",
+   "ord": "000",
+   "type": "용역",
+   "title": "자연어 이해 기반 음성주문 AI Agent SW 개발 용역",
+   "org": "한국공학대학교 산학협력단",
+   "demand": "한국공학대학교 산학협력단",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 14:23:20",
+   "closeDt": "2026-11-30 17:00:00",
+   "budget": 19800000,
+   "estPrice": 18000000,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865532&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": {
+    "winner": "주식회사 아이덱스",
+    "bizno": "1198639443",
+    "amount": 18810000,
+    "rate": 100.0,
+    "openDt": "2026-12-01 10:22:04"
+   },
+   "kind": "대학·연구기관",
+   "field": "플랫폼·시스템 구축",
+   "dupIds": [
+    "R26BK01865532-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01864639-000",
+   "no": "R26BK01864639",
+   "ord": "000",
+   "type": "용역",
+   "title": "자율형 인공지능 적합 데이터 파이프라인 및 데이터 품질 관리 시스템 구축사업",
+   "org": "조달청",
+   "demand": "국가과학기술연구회",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 14:10:33",
+   "closeDt": "2026-12-22 10:00:00",
+   "budget": 435330000,
+   "estPrice": 395754545,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864639&bidPbancOrd=000",
+   "firstSeen": "2026-11-21",
+   "keywords": [
+    "인공지능"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "데이터·빅데이터",
+   "dupIds": [
+    "R26BK01843717-000",
+    "R26BK01843717-001",
+    "R26BK01864639-000"
+   ],
+   "dups": 3
+  },
+  {
+   "id": "R26BK01865372-000",
+   "no": "R26BK01865372",
+   "ord": "000",
+   "type": "용역",
+   "title": "(재공고)AI 설계 통합 플랫폼 연계를 위한 초고속 사출성형 시뮬레이터 탑재 및 AICAE 인터페이싱 기술 개발",
+   "org": "한국생산기술연구원",
+   "demand": "한국생산기술연구원",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 13:56:29",
+   "closeDt": "2026-12-11 10:00:00",
+   "budget": 14960000,
+   "estPrice": 13600000,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865372&bidPbancOrd=000",
+   "firstSeen": "2026-11-19",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "플랫폼·시스템 구축",
+   "dupIds": [
+    "R26BK01838974-000",
+    "R26BK01865372-000"
+   ],
+   "dups": 2
+  },
+  {
+   "id": "R26BK01865376-000",
+   "no": "R26BK01865376",
+   "ord": "000",
+   "type": "물품",
+   "title": "OHT 픽업용 AI 모션제어 시스템",
+   "org": "한국생산기술연구원",
+   "demand": "한국생산기술연구원",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 13:53:11",
+   "closeDt": "2026-12-01 12:00:00",
+   "budget": 42900000,
+   "estPrice": 39000000,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865376&bidPbancOrd=000",
+   "firstSeen": "2026-11-10",
+   "keywords": [
+    "AI"
+   ],
+   "award": {
+    "winner": "주식회사 온시스",
+    "bizno": "8658100935",
+    "amount": 41988370,
+    "rate": 100.0,
+    "openDt": "2026-12-01 16:20:40"
+   },
+   "kind": "대학·연구기관",
+   "field": "플랫폼·시스템 구축",
+   "dupIds": [
+    "R26BK01816681-000",
+    "R26BK01835777-000",
+    "R26BK01865376-000"
+   ],
+   "dups": 3
+  },
+  {
+   "id": "R26BK01865233-000",
+   "no": "R26BK01865233",
+   "ord": "000",
+   "type": "물품",
+   "title": "AI 기반 터널화재 선제대응 시스템 물품구매",
+   "org": "주식회사 이스온",
+   "demand": "주식회사 이스온",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 13:45:29",
+   "closeDt": "2026-12-11 16:00:00",
+   "budget": 494340000,
+   "estPrice": 449400000,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865233&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "기타",
+   "field": "플랫폼·시스템 구축",
+   "dupIds": [
+    "R26BK01865233-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01865184-000",
+   "no": "R26BK01865184",
+   "ord": "000",
+   "type": "물품",
+   "title": "[수의시담]AI 인프라 확장용 GPU서버",
+   "org": "한국공학대학교 산학협력단",
+   "demand": "한국공학대학교 산학협력단",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 13:45:15",
+   "closeDt": "2026-11-30 16:00:00",
+   "budget": 29975000,
+   "estPrice": 27250000,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865184&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": {
+    "winner": "주식회사 제타존",
+    "bizno": "8708802026",
+    "amount": 26407975,
+    "rate": 92.736,
+    "openDt": "2026-11-30 17:10:29"
+   },
+   "kind": "대학·연구기관",
+   "field": "장비·물품 구매",
+   "dupIds": [
+    "R26BK01865184-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01862712-000",
+   "no": "R26BK01862712",
+   "ord": "000",
+   "type": "물품",
+   "title": "[성장엔진 브랜드 단과대학 및 AI 거점대학 패키지] 기계공학부 용융로 장착 글로브박스 구매",
+   "org": "조달청 부산지방조달청",
+   "demand": "부산대학교",
+   "region": "부산",
+   "noticeDt": "2026-11-30 13:24:29",
+   "closeDt": "2026-12-11 10:00:00",
+   "budget": 131872330,
+   "estPrice": 118700000,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862712&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "장비·물품 구매",
+   "dupIds": [
+    "R26BK01862712-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01862704-000",
+   "no": "R26BK01862704",
+   "ord": "000",
+   "type": "물품",
+   "title": "[성장엔진 브랜드 단과대학 및 AI 거점대학 패키지] 항공우주공학과 로터 음향 호버 시험설비 구매",
+   "org": "조달청 부산지방조달청",
+   "demand": "부산대학교",
+   "region": "부산",
+   "noticeDt": "2026-11-30 13:24:12",
+   "closeDt": "2026-12-11 10:00:00",
+   "budget": 705630000,
+   "estPrice": 636363636,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862704&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "장비·물품 구매",
+   "dupIds": [
+    "R26BK01862704-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01862697-000",
+   "no": "R26BK01862697",
+   "ord": "000",
+   "type": "물품",
+   "title": "[성장엔진 브랜드 단과대학 및 AI 거점대학 패키지] 첨단융합학부 Physical AI용 전지·반도체 소재의 신뢰성 분석 시스템 구매",
+   "org": "조달청 부산지방조달청",
+   "demand": "부산대학교",
+   "region": "부산",
+   "noticeDt": "2026-11-30 13:23:36",
+   "closeDt": "2026-12-11 10:00:00",
+   "budget": 806390000,
+   "estPrice": 727272727,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862697&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "플랫폼·시스템 구축",
+   "dupIds": [
+    "R26BK01862697-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01834671-000",
+   "no": "R26BK01834671",
+   "ord": "000",
+   "type": "용역",
+   "title": "부산교육대학교  AI 디지털 중심 에듀테크 전자도서관(교육특화 콘텐츠 플랫폼) 구축 용역",
+   "org": "조달청 부산지방조달청",
+   "demand": "부산교육대학교",
+   "region": "부산",
+   "noticeDt": "2026-11-30 12:39:48",
+   "closeDt": "2026-12-15 10:00:00",
+   "budget": 151450000,
+   "estPrice": 136363636,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01834671&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01834671-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01865066-000",
+   "no": "R26BK01865066",
+   "ord": "000",
+   "type": "용역",
+   "title": "【2026년 AID지원사업】AI전공 공통 교육과정 개발 입찰공고",
+   "org": "유한대학 산학협력단",
+   "demand": "유한대학 산학협력단",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 12:26:04",
+   "closeDt": "",
+   "budget": 40000000,
+   "estPrice": 36363636,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865066&bidPbancOrd=000",
+   "firstSeen": "2026-12-01",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01865066-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01864985-000",
+   "no": "R26BK01864985",
+   "ord": "000",
+   "type": "물품",
+   "title": "선박용 AI 상황인식 어라운드뷰 시스템",
+   "org": "한국해양과학기술원 부설 선박해양플랜트연구소",
+   "demand": "한국해양과학기술원 부설 선박해양플랜트연구소",
+   "region": "중앙·기타",
+   "noticeDt": "2026-11-30 11:40:23",
+   "closeDt": "2026-11-30 16:00:00",
+   "budget": 93500000,
+   "estPrice": 85000000,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864985&bidPbancOrd=000",
+   "firstSeen": "2026-11-05",
+   "keywords": [
+    "AI"
+   ],
+   "award": {
+    "winner": "씨드로닉스 주식회사",
+    "bizno": "5848600254",
+    "amount": 93300000,
+    "rate": 99.786,
+    "openDt": "2026-12-01 14:15:19"
+   },
+   "kind": "대학·연구기관",
+   "field": "플랫폼·시스템 구축",
+   "dupIds": [
+    "R26BK01804589-000",
+    "R26BK01864985-000"
+   ],
+   "dups": 2
   },
   {
    "id": "R26BK01864522-000",
@@ -174,11 +2511,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "유지보수·운영",
    "dupIds": [
     "R26BK01864522-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "유지보수·운영",
    "dups": 1
   },
   {
@@ -201,11 +2538,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "감리·컨설팅·연구",
    "dupIds": [
     "R26BK01853286-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "감리·컨설팅·연구",
    "dups": 1
   },
   {
@@ -228,11 +2565,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "장비·물품 구매",
    "dupIds": [
     "R26BK01863528-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "장비·물품 구매",
    "dups": 1
   },
   {
@@ -255,11 +2592,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "교육·연수·행사",
    "dupIds": [
     "R26BK01864182-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "교육·연수·행사",
    "dups": 1
   },
   {
@@ -282,11 +2619,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "플랫폼·시스템 구축",
    "dupIds": [
     "R26BK01864570-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "플랫폼·시스템 구축",
    "dups": 1
   },
   {
@@ -309,11 +2646,11 @@
     "인공지능"
    ],
    "award": null,
-   "kind": "교육청·학교",
-   "field": "기타",
    "dupIds": [
     "R26BK01864440-000"
    ],
+   "kind": "교육청·학교",
+   "field": "기타",
    "dups": 1
   },
   {
@@ -336,40 +2673,12 @@
     "AI"
    ],
    "award": null,
-   "kind": "지자체",
-   "field": "기타",
    "dupIds": [
     "R26BK01853568-000",
     "R26BK01853568-001"
    ],
-   "dups": 2
-  },
-  {
-   "id": "R26BK01843717-001",
-   "no": "R26BK01843717",
-   "ord": "001",
-   "type": "용역",
-   "title": "자율형 인공지능 적합 데이터 파이프라인 및 데이터 품질 관리 시스템 구축사업",
-   "org": "조달청",
-   "demand": "국가과학기술연구회",
-   "region": "중앙·기타",
-   "noticeDt": "2026-11-30 10:35:40",
-   "closeDt": "2026-12-16 10:00:00",
-   "budget": 435330000,
-   "estPrice": 395754545,
-   "method": "제한경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01843717&bidPbancOrd=001",
-   "firstSeen": "2026-11-21",
-   "keywords": [
-    "인공지능"
-   ],
-   "award": null,
-   "kind": "대학·연구기관",
-   "field": "데이터·빅데이터",
-   "dupIds": [
-    "R26BK01843717-000",
-    "R26BK01843717-001"
-   ],
+   "kind": "지자체",
+   "field": "기타",
    "dups": 2
   },
   {
@@ -392,12 +2701,12 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "장비·물품 구매",
    "dupIds": [
     "R26BK01831848-000",
     "R26BK01864489-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "장비·물품 구매",
    "dups": 2
   },
   {
@@ -420,11 +2729,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "플랫폼·시스템 구축",
    "dupIds": [
     "R26BK01864384-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "플랫폼·시스템 구축",
    "dups": 1
   },
   {
@@ -447,11 +2756,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "장비·물품 구매",
    "dupIds": [
     "R26BK01857966-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "장비·물품 구매",
    "dups": 1
   },
   {
@@ -474,11 +2783,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "플랫폼·시스템 구축",
    "dupIds": [
     "R26BK01864220-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "플랫폼·시스템 구축",
    "dups": 1
   },
   {
@@ -501,11 +2810,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "공공기관·출자출연",
-   "field": "유지보수·운영",
    "dupIds": [
     "R26BK01863011-000"
    ],
+   "kind": "공공기관·출자출연",
+   "field": "유지보수·운영",
    "dups": 1
   },
   {
@@ -528,12 +2837,12 @@
     "AI"
    ],
    "award": null,
-   "kind": "공공기관·출자출연",
-   "field": "장비·물품 구매",
    "dupIds": [
     "R26BK01682803-000",
     "R26BK01864277-000"
    ],
+   "kind": "공공기관·출자출연",
+   "field": "장비·물품 구매",
    "dups": 2
   },
   {
@@ -556,11 +2865,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "장비·물품 구매",
    "dupIds": [
     "R26BK01864172-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "장비·물품 구매",
    "dups": 1
   },
   {
@@ -583,12 +2892,12 @@
     "인공지능"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "감리·컨설팅·연구",
    "dupIds": [
     "R26BK01839545-000",
     "R26BK01864007-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "감리·컨설팅·연구",
    "dups": 2
   },
   {
@@ -611,12 +2920,12 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "장비·물품 구매",
    "dupIds": [
     "R26BK01816406-000",
     "R26BK01864093-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "장비·물품 구매",
    "dups": 2
   },
   {
@@ -639,11 +2948,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "교육·연수·행사",
    "dupIds": [
     "R26BK01864051-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "교육·연수·행사",
    "dups": 1
   },
   {
@@ -939,7 +3248,13 @@
    "keywords": [
     "AI"
    ],
-   "award": null,
+   "award": {
+    "winner": "주식회사 슈퍼솔루션",
+    "bizno": "1138620325",
+    "amount": 23298000,
+    "rate": 96.978,
+    "openDt": "2026-12-01 15:30:20"
+   },
    "dupIds": [
     "R26BK01784049-000",
     "R26BK01818651-000",
@@ -1023,7 +3338,13 @@
    "keywords": [
     "AI"
    ],
-   "award": null,
+   "award": {
+    "winner": "주식회사 로드맵",
+    "bizno": "7108801671",
+    "amount": 38200000,
+    "rate": 97.948,
+    "openDt": "2026-11-30 17:32:34"
+   },
    "dupIds": [
     "R26BK01861381-000"
    ],
@@ -1187,7 +3508,13 @@
    "keywords": [
     "AI"
    ],
-   "award": null,
+   "award": {
+    "winner": "(주)리더스시스템즈",
+    "bizno": "1068617609",
+    "amount": 46377000,
+    "rate": 97.998,
+    "openDt": "2026-11-30 15:00:38"
+   },
    "dupIds": [
     "R26BK01765331-000",
     "R26BK01790006-000",
@@ -1245,7 +3572,13 @@
    "keywords": [
     "AI"
    ],
-   "award": null,
+   "award": {
+    "winner": "와이브릿지(주)",
+    "bizno": "1858703099",
+    "amount": 42000000,
+    "rate": 99.526,
+    "openDt": "2026-11-30 13:21:22"
+   },
    "dupIds": [
     "R26BK01861912-000"
    ],
@@ -1437,7 +3770,13 @@
    "keywords": [
     "AI"
    ],
-   "award": null,
+   "award": {
+    "winner": "원주진로지원센터 이룸협동조합",
+    "bizno": "5648803101",
+    "amount": 20235000,
+    "rate": 95.0,
+    "openDt": "2026-11-30 14:23:25"
+   },
    "dupIds": [
     "R26BK01861527-000"
    ],
@@ -1492,7 +3831,13 @@
     "AI",
     "빅데이터"
    ],
-   "award": null,
+   "award": {
+    "winner": "주식회사 미소아이티",
+    "bizno": "1208742187",
+    "amount": 254408000,
+    "rate": 99.846,
+    "openDt": "2026-11-30 16:13:02"
+   },
    "dupIds": [
     "R26BK01734797-000",
     "R26BK01765511-000",
@@ -1535,60 +3880,6 @@
    "kind": "교육청·학교",
    "field": "교육·연수·행사",
    "dups": 2
-  },
-  {
-   "id": "R26BK01860784-000",
-   "no": "R26BK01860784",
-   "ord": "000",
-   "type": "물품",
-   "title": "반곡고등학교 피지컬AI거점학교 물품 구매 수의계약 견적서 제출 안내 공고(중기간제품)",
-   "org": "세종특별자치시교육청 반곡고등학교",
-   "demand": "세종특별자치시교육청 반곡고등학교",
-   "region": "세종",
-   "noticeDt": "2026-11-27 09:49:13",
-   "closeDt": "2026-12-04 10:00:00",
-   "budget": 29500000,
-   "estPrice": 26818182,
-   "method": "수의계약",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860784&bidPbancOrd=000",
-   "firstSeen": "2026-11-27",
-   "keywords": [
-    "AI"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01860784-000"
-   ],
-   "kind": "교육청·학교",
-   "field": "장비·물품 구매",
-   "dups": 1
-  },
-  {
-   "id": "R26BK01860766-000",
-   "no": "R26BK01860766",
-   "ord": "000",
-   "type": "물품",
-   "title": "반곡고등학교 피지컬AI거점학교 물품 구매 수의계약 견적서 제출 안내 공고",
-   "org": "세종특별자치시교육청 반곡고등학교",
-   "demand": "세종특별자치시교육청 반곡고등학교",
-   "region": "세종",
-   "noticeDt": "2026-11-27 09:48:20",
-   "closeDt": "2026-12-04 10:00:00",
-   "budget": 69514000,
-   "estPrice": 63194545,
-   "method": "수의계약",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860766&bidPbancOrd=000",
-   "firstSeen": "2026-11-27",
-   "keywords": [
-    "AI"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01860766-000"
-   ],
-   "kind": "교육청·학교",
-   "field": "장비·물품 구매",
-   "dups": 1
   },
   {
    "id": "R26BK01833640-001",
@@ -4130,7 +6421,13 @@
    "keywords": [
     "AI"
    ],
-   "award": null,
+   "award": {
+    "winner": "엠에스텍",
+    "bizno": "7580203186",
+    "amount": 11796502,
+    "rate": 88.036,
+    "openDt": "2026-11-30 11:14:16"
+   },
    "dupIds": [
     "R26BK01851772-000"
    ],
@@ -4308,33 +6605,6 @@
     "R26BK01849789-000"
    ],
    "kind": "대학·연구기관",
-   "field": "플랫폼·시스템 구축",
-   "dups": 1
-  },
-  {
-   "id": "R26BK01851228-000",
-   "no": "R26BK01851228",
-   "ord": "000",
-   "type": "용역",
-   "title": "온디바이스 형태의 AI 의사결정체계 개발 실증 사업",
-   "org": "국방부 국군재정관리단",
-   "demand": "전투지휘훈련단",
-   "region": "중앙·기타",
-   "noticeDt": "2026-11-24 11:28:50",
-   "closeDt": "2026-12-07 11:00:00",
-   "budget": 600000000,
-   "estPrice": 545454545,
-   "method": "일반경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01851228&bidPbancOrd=000",
-   "firstSeen": "2026-11-24",
-   "keywords": [
-    "AI"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01851228-000"
-   ],
-   "kind": "기타",
    "field": "플랫폼·시스템 구축",
    "dups": 1
   },
@@ -5101,33 +7371,6 @@
    "dups": 1
   },
   {
-   "id": "R26BK01848281-000",
-   "no": "R26BK01848281",
-   "ord": "000",
-   "type": "물품",
-   "title": "[AID] 대학 신규 AID사업 대비 고성능 AI/DX 실습 장비 도입 및 구축",
-   "org": "경복대학산학협력단",
-   "demand": "경복대학산학협력단",
-   "region": "중앙·기타",
-   "noticeDt": "2026-11-23 14:43:44",
-   "closeDt": "2026-12-01 10:00:00",
-   "budget": 372900000,
-   "estPrice": 339000000,
-   "method": "제한경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01848281&bidPbancOrd=000",
-   "firstSeen": "2026-11-24",
-   "keywords": [
-    "AI"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01848281-000"
-   ],
-   "kind": "대학·연구기관",
-   "field": "플랫폼·시스템 구축",
-   "dups": 1
-  },
-  {
    "id": "R26BK01848735-000",
    "no": "R26BK01848735",
    "ord": "000",
@@ -5766,7 +8009,13 @@
    "keywords": [
     "AI"
    ],
-   "award": null,
+   "award": {
+    "winner": "동명전기기계 주식회사",
+    "bizno": "6998103238",
+    "amount": 29915738,
+    "rate": 88.017,
+    "openDt": "2026-11-30 12:51:51"
+   },
    "dupIds": [
     "R26BK01846535-000"
    ],
@@ -5964,33 +8213,6 @@
    ],
    "kind": "대학·연구기관",
    "field": "유지보수·운영",
-   "dups": 1
-  },
-  {
-   "id": "R26BK01844628-000",
-   "no": "R26BK01844628",
-   "ord": "000",
-   "type": "물품",
-   "title": "InfraScan AI 이동형 드론 통제소 제작 구매",
-   "org": "에스큐엔지니어링(주)",
-   "demand": "에스큐엔지니어링(주)",
-   "region": "중앙·기타",
-   "noticeDt": "2026-11-20 15:30:41",
-   "closeDt": "2026-12-01 14:00:00",
-   "budget": 121000000,
-   "estPrice": 110000000,
-   "method": "일반경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01844628&bidPbancOrd=000",
-   "firstSeen": "2026-11-21",
-   "keywords": [
-    "AI"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01844628-000"
-   ],
-   "kind": "기타",
-   "field": "장비·물품 구매",
    "dups": 1
   },
   {
@@ -6317,7 +8539,13 @@
    "keywords": [
     "AI"
    ],
-   "award": null,
+   "award": {
+    "winner": "쓰리에스시스템",
+    "bizno": "8075800625",
+    "amount": 91600000,
+    "rate": 91.483,
+    "openDt": "2026-11-30 13:15:19"
+   },
    "dupIds": [
     "R26BK01844032-000"
    ],
@@ -6444,34 +8672,6 @@
    "kind": "대학·연구기관",
    "field": "교육·연수·행사",
    "dups": 1
-  },
-  {
-   "id": "R26BK01841860-001",
-   "no": "R26BK01841860",
-   "ord": "001",
-   "type": "용역",
-   "title": "한림대학교 동계 Hallym AI-powered Global Solve-A-Thon(HAIGS) 프로그램 운영 업체 선정",
-   "org": "한림대학교 산학협력단",
-   "demand": "한림대학교 산학협력단",
-   "region": "중앙·기타",
-   "noticeDt": "2026-11-20 08:45:04",
-   "closeDt": "2026-12-03 10:00:00",
-   "budget": 41000000,
-   "estPrice": 37272727,
-   "method": "일반경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841860&bidPbancOrd=001",
-   "firstSeen": "2026-11-20",
-   "keywords": [
-    "AI"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01841860-000",
-    "R26BK01841860-001"
-   ],
-   "kind": "대학·연구기관",
-   "field": "기타",
-   "dups": 2
   },
   {
    "id": "R26BK01843283-000",
@@ -6635,33 +8835,6 @@
    ],
    "kind": "대학·연구기관",
    "field": "장비·물품 구매",
-   "dups": 1
-  },
-  {
-   "id": "R26BK01841479-000",
-   "no": "R26BK01841479",
-   "ord": "000",
-   "type": "용역",
-   "title": "(긴급)2027년 빅데이터 통합플랫폼 운영 및 유지관리 용역",
-   "org": "대구광역시",
-   "demand": "대구광역시",
-   "region": "대구",
-   "noticeDt": "2026-11-19 16:00:42",
-   "closeDt": "2026-12-01 10:00:00",
-   "budget": 199960000,
-   "estPrice": 181781818,
-   "method": "일반경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841479&bidPbancOrd=000",
-   "firstSeen": "2026-11-20",
-   "keywords": [
-    "빅데이터"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01841479-000"
-   ],
-   "kind": "지자체",
-   "field": "유지보수·운영",
    "dups": 1
   },
   {
@@ -6945,61 +9118,6 @@
    "dups": 1
   },
   {
-   "id": "R26BK01841560-000",
-   "no": "R26BK01841560",
-   "ord": "000",
-   "type": "용역",
-   "title": "[인공지능부트캠프사업단] AI 해외교육 프로그램 용역(2차)",
-   "org": "대구가톨릭대학교 산학협력단",
-   "demand": "대구가톨릭대학교 산학협력단",
-   "region": "대구",
-   "noticeDt": "2026-11-19 11:30:13",
-   "closeDt": "",
-   "budget": 71000000,
-   "estPrice": 64545455,
-   "method": "제한경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841560&bidPbancOrd=000",
-   "firstSeen": "2026-11-19",
-   "keywords": [
-    "AI",
-    "인공지능"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01841560-000"
-   ],
-   "kind": "대학·연구기관",
-   "field": "교육·연수·행사",
-   "dups": 1
-  },
-  {
-   "id": "R26BK01841377-000",
-   "no": "R26BK01841377",
-   "ord": "000",
-   "type": "용역",
-   "title": "AI 기반 금형 설계 자동화를 위한 학습 데이터 생성 체계 및 AICADCAECAD 인터페이스 개발",
-   "org": "한국생산기술연구원",
-   "demand": "한국생산기술연구원",
-   "region": "중앙·기타",
-   "noticeDt": "2026-11-19 10:57:37",
-   "closeDt": "2026-11-30 12:00:00",
-   "budget": 14960000,
-   "estPrice": 13600000,
-   "method": "제한경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841377&bidPbancOrd=000",
-   "firstSeen": "2026-11-19",
-   "keywords": [
-    "AI"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01841377-000"
-   ],
-   "kind": "대학·연구기관",
-   "field": "RPA·업무자동화",
-   "dups": 1
-  },
-  {
    "id": "R26BK01841054-000",
    "no": "R26BK01841054",
    "ord": "000",
@@ -7128,7 +9246,13 @@
    "keywords": [
     "AI"
    ],
-   "award": null,
+   "award": {
+    "winner": "주식회사 에이원테크놀로지",
+    "bizno": "6098610653",
+    "amount": 75000000,
+    "rate": 92.592,
+    "openDt": "2026-11-30 15:04:29"
+   },
    "dupIds": [
     "R26BK01839976-000"
    ],
@@ -7390,34 +9514,6 @@
    "dups": 3
   },
   {
-   "id": "R26BK01839120-000",
-   "no": "R26BK01839120",
-   "ord": "000",
-   "type": "용역",
-   "title": "(2단계) AI, 빅데이터 기반 기뢰전작전지원체계 구축사업",
-   "org": "국방부 국군재정관리단",
-   "demand": "국방부 국군재정관리단",
-   "region": "중앙·기타",
-   "noticeDt": "2026-11-18 16:48:44",
-   "closeDt": "2026-12-01 11:00:00",
-   "budget": 1556000000,
-   "estPrice": 1414545455,
-   "method": "일반경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839120&bidPbancOrd=000",
-   "firstSeen": "2026-11-19",
-   "keywords": [
-    "AI",
-    "빅데이터"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01839120-000"
-   ],
-   "kind": "기타",
-   "field": "데이터·빅데이터",
-   "dups": 1
-  },
-  {
    "id": "R26BK01839980-000",
    "no": "R26BK01839980",
    "ord": "000",
@@ -7643,33 +9739,6 @@
    "dups": 1
   },
   {
-   "id": "R26BK01838974-000",
-   "no": "R26BK01838974",
-   "ord": "000",
-   "type": "용역",
-   "title": "AI 설계 통합 플랫폼 연계를 위한 초고속 사출성형 시뮬레이터 탑재 및 AICAE 인터페이싱 기술 개발",
-   "org": "한국생산기술연구원",
-   "demand": "한국생산기술연구원",
-   "region": "중앙·기타",
-   "noticeDt": "2026-11-18 13:33:05",
-   "closeDt": "2026-11-30 10:00:00",
-   "budget": 14960000,
-   "estPrice": 13600000,
-   "method": "제한경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01838974&bidPbancOrd=000",
-   "firstSeen": "2026-11-19",
-   "keywords": [
-    "AI"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01838974-000"
-   ],
-   "kind": "대학·연구기관",
-   "field": "플랫폼·시스템 구축",
-   "dups": 1
-  },
-  {
    "id": "R26BK01838697-000",
    "no": "R26BK01838697",
    "ord": "000",
@@ -7695,35 +9764,6 @@
    "kind": "대학·연구기관",
    "field": "플랫폼·시스템 구축",
    "dups": 1
-  },
-  {
-   "id": "R26BK01838477-000",
-   "no": "R26BK01838477",
-   "ord": "000",
-   "type": "물품",
-   "title": "대규모 언어모델(LLM) 데이터 학습 및 고성능 연산을 위한 GPU 연산 서버 구매",
-   "org": "조달청 제주지방조달청",
-   "demand": "제주대학교 산학협력단",
-   "region": "제주",
-   "noticeDt": "2026-11-18 13:10:54",
-   "closeDt": "2026-12-01 10:00:00",
-   "budget": 200547420,
-   "estPrice": 180661000,
-   "method": "제한경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01838477&bidPbancOrd=000",
-   "firstSeen": "2026-11-18",
-   "keywords": [
-    "LLM"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01836286-000",
-    "R26BK01836286-001",
-    "R26BK01838477-000"
-   ],
-   "kind": "대학·연구기관",
-   "field": "생성형AI·LLM",
-   "dups": 3
   },
   {
    "id": "R26BK01837421-000",
@@ -7959,33 +9999,6 @@
    "dups": 1
   },
   {
-   "id": "R26BK01837586-000",
-   "no": "R26BK01837586",
-   "ord": "000",
-   "type": "물품",
-   "title": "AI 스마트홈 GPU 서버 네트워크 장비(L3 스위치) 구매 및 설치",
-   "org": "엔에이치엔와플랫 주식회사",
-   "demand": "엔에이치엔와플랫 주식회사",
-   "region": "중앙·기타",
-   "noticeDt": "2026-11-17 22:12:29",
-   "closeDt": "2026-11-26 14:00:00",
-   "budget": 32311400,
-   "estPrice": 29374000,
-   "method": "일반경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01837586&bidPbancOrd=000",
-   "firstSeen": "2026-11-18",
-   "keywords": [
-    "AI"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01837586-000"
-   ],
-   "kind": "기타",
-   "field": "장비·물품 구매",
-   "dups": 1
-  },
-  {
    "id": "R26BK01837606-000",
    "no": "R26BK01837606",
    "ord": "000",
@@ -8176,33 +10189,6 @@
    "dups": 1
   },
   {
-   "id": "R26BK01837152-000",
-   "no": "R26BK01837152",
-   "ord": "000",
-   "type": "용역",
-   "title": "2027년 빅데이터 시스템 통합 유지관리 용역",
-   "org": "제주특별자치도",
-   "demand": "제주특별자치도",
-   "region": "제주",
-   "noticeDt": "2026-11-17 17:43:23",
-   "closeDt": "",
-   "budget": 239220000,
-   "estPrice": 217472727,
-   "method": "제한경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01837152&bidPbancOrd=000",
-   "firstSeen": "2026-11-18",
-   "keywords": [
-    "빅데이터"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01837152-000"
-   ],
-   "kind": "지자체",
-   "field": "유지보수·운영",
-   "dups": 1
-  },
-  {
    "id": "R26BK01837180-000",
    "no": "R26BK01837180",
    "ord": "000",
@@ -8256,34 +10242,6 @@
    ],
    "kind": "공공기관·출자출연",
    "field": "교육·연수·행사",
-   "dups": 1
-  },
-  {
-   "id": "R26BK01837136-000",
-   "no": "R26BK01837136",
-   "ord": "000",
-   "type": "용역",
-   "title": "생성형 AI 이용자 참여플랫폼 시스템 유지보수 및 운영 지원",
-   "org": "사단법인 한국정보통신진흥협회",
-   "demand": "사단법인 한국정보통신진흥협회",
-   "region": "중앙·기타",
-   "noticeDt": "2026-11-17 17:19:38",
-   "closeDt": "",
-   "budget": 20000000,
-   "estPrice": 18181818,
-   "method": "일반경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01837136&bidPbancOrd=000",
-   "firstSeen": "2026-11-18",
-   "keywords": [
-    "AI",
-    "생성형"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01837136-000"
-   ],
-   "kind": "공공기관·출자출연",
-   "field": "유지보수·운영",
    "dups": 1
   },
   {
@@ -8774,34 +10732,6 @@
    "kind": "대학·연구기관",
    "field": "플랫폼·시스템 구축",
    "dups": 1
-  },
-  {
-   "id": "R26BK01835777-000",
-   "no": "R26BK01835777",
-   "ord": "000",
-   "type": "물품",
-   "title": "OHT 픽업용 AI 모션제어 시스템",
-   "org": "한국생산기술연구원",
-   "demand": "한국생산기술연구원",
-   "region": "중앙·기타",
-   "noticeDt": "2026-11-17 13:31:54",
-   "closeDt": "2026-11-23 12:00:00",
-   "budget": 42900000,
-   "estPrice": 39000000,
-   "method": "제한경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01835777&bidPbancOrd=000",
-   "firstSeen": "2026-11-10",
-   "keywords": [
-    "AI"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01816681-000",
-    "R26BK01835777-000"
-   ],
-   "kind": "대학·연구기관",
-   "field": "플랫폼·시스템 구축",
-   "dups": 2
   },
   {
    "id": "R26BK01834642-000",
@@ -9715,34 +11645,6 @@
    ],
    "kind": "지자체",
    "field": "유지보수·운영",
-   "dups": 2
-  },
-  {
-   "id": "R26BK01832626-000",
-   "no": "R26BK01832626",
-   "ord": "000",
-   "type": "용역",
-   "title": "순천향대학교 AI의료융합데이터센터 플랫폼 구축 사업(재공고)",
-   "org": "순천향대학교",
-   "demand": "순천향대학교",
-   "region": "충남",
-   "noticeDt": "2026-11-16 14:20:09",
-   "closeDt": "2026-11-27 10:00:00",
-   "budget": 596200000,
-   "estPrice": 542000000,
-   "method": "제한경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01832626&bidPbancOrd=000",
-   "firstSeen": "2026-11-05",
-   "keywords": [
-    "AI"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01756453-000",
-    "R26BK01832626-000"
-   ],
-   "kind": "대학·연구기관",
-   "field": "데이터·빅데이터",
    "dups": 2
   },
   {
@@ -10777,33 +12679,6 @@
    "dups": 1
   },
   {
-   "id": "R26BK01823446-000",
-   "no": "R26BK01823446",
-   "ord": "000",
-   "type": "용역",
-   "title": "[앵커] 기업 수요 맞춤형 모빌리티 제조 R&D 연계 AI 융합 실증 프로젝트 용역 업체 선정",
-   "org": "조선이공대학교 산학협력단",
-   "demand": "조선이공대학교 산학협력단",
-   "region": "중앙·기타",
-   "noticeDt": "2026-11-13 09:32:21",
-   "closeDt": "",
-   "budget": 63000000,
-   "estPrice": 57272727,
-   "method": "제한경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01823446&bidPbancOrd=000",
-   "firstSeen": "2026-11-13",
-   "keywords": [
-    "AI"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01823446-000"
-   ],
-   "kind": "대학·연구기관",
-   "field": "기타",
-   "dups": 1
-  },
-  {
    "id": "R26BK01820788-000",
    "no": "R26BK01820788",
    "ord": "000",
@@ -10829,35 +12704,6 @@
    "kind": "교육청·학교",
    "field": "교육·연수·행사",
    "dups": 1
-  },
-  {
-   "id": "R26BK01801975-001",
-   "no": "R26BK01801975",
-   "ord": "001",
-   "type": "물품",
-   "title": "인공지능연구소 고성능 그래픽 처리 장치 구매",
-   "org": "한경국립대학교 안성캠퍼스 산학협력단",
-   "demand": "한경국립대학교 안성캠퍼스 산학협력단",
-   "region": "경기",
-   "noticeDt": "2026-11-13 09:18:44",
-   "closeDt": "2026-11-06 13:10:00",
-   "budget": 32000000,
-   "estPrice": 29090909,
-   "method": "수의계약",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01801975&bidPbancOrd=001",
-   "firstSeen": "2026-11-05",
-   "keywords": [
-    "인공지능"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01761509-000",
-    "R26BK01801975-000",
-    "R26BK01801975-001"
-   ],
-   "kind": "대학·연구기관",
-   "field": "감리·컨설팅·연구",
-   "dups": 3
   },
   {
    "id": "R26BK01828005-000",
@@ -11908,34 +13754,6 @@
    "dups": 4
   },
   {
-   "id": "R26BK01823988-000",
-   "no": "R26BK01823988",
-   "ord": "000",
-   "type": "용역",
-   "title": "시뮬레이션 AI 기반 열공정 합성데이터 생성 파이프라인 기초 설계 및 프로토타입 개발 용역",
-   "org": "한국생산기술연구원",
-   "demand": "한국생산기술연구원",
-   "region": "중앙·기타",
-   "noticeDt": "2026-11-11 14:55:04",
-   "closeDt": "2026-11-23 10:00:00",
-   "budget": 115000000,
-   "estPrice": 104545455,
-   "method": "제한경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01823988&bidPbancOrd=000",
-   "firstSeen": "2026-11-05",
-   "keywords": [
-    "AI"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01784712-000",
-    "R26BK01823988-000"
-   ],
-   "kind": "대학·연구기관",
-   "field": "데이터·빅데이터",
-   "dups": 2
-  },
-  {
    "id": "R26BK01821145-000",
    "no": "R26BK01821145",
    "ord": "000",
@@ -12811,7 +14629,13 @@
    "keywords": [
     "AI"
    ],
-   "award": null,
+   "award": {
+    "winner": "인천태화관광 주식회사",
+    "bizno": "1318644209",
+    "amount": 171544000,
+    "rate": 94.655,
+    "openDt": "2026-11-30 11:06:13"
+   },
    "dupIds": [
     "R26BK01820226-000"
    ],
@@ -17557,40 +19381,6 @@
    "kind": "공공기관·출자출연",
    "field": "유지보수·운영",
    "dups": 1
-  },
-  {
-   "id": "R26BK01804589-000",
-   "no": "R26BK01804589",
-   "ord": "000",
-   "type": "물품",
-   "title": "선박용 AI 상황인식 어라운드뷰 시스템",
-   "org": "한국해양과학기술원 부설 선박해양플랜트연구소",
-   "demand": "한국해양과학기술원 부설 선박해양플랜트연구소",
-   "region": "중앙·기타",
-   "noticeDt": "2026-11-02 16:24:30",
-   "closeDt": "2026-11-04 18:00:00",
-   "budget": 280500000,
-   "estPrice": 255000000,
-   "method": "수의계약",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01804589&bidPbancOrd=000",
-   "firstSeen": "2026-11-05",
-   "keywords": [
-    "AI"
-   ],
-   "award": {
-    "winner": "씨드로닉스 주식회사",
-    "bizno": "5848600254",
-    "amount": 280000000,
-    "rate": 99.821,
-    "openDt": "2026-11-04 18:14:45"
-   },
-   "dupIds": [
-    "R26BK01804589-000",
-    "R26BK01864985-000"
-   ],
-   "kind": "대학·연구기관",
-   "field": "플랫폼·시스템 구축",
-   "dups": 2
   },
   {
    "id": "R26BK01804557-000",
