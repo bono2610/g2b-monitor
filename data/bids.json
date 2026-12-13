@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:33+09:00",
+ "updated": "2026-12-13T18:20+09:00",
  "keywords": [
   "인공지능",
   "AI",
@@ -119,14 +119,42 @@
  },
  "stats": {
   "total": 2228,
-  "addedThisRun": 0,
+  "addedThisRun": 1,
   "awardsLinked": 0,
   "excluded": 0,
-  "beforeDedup": 3431,
+  "beforeDedup": 3432,
   "afterDedup": 2228
  },
  "errors": [],
  "items": [
+  {
+   "id": "R26BK01877965-001",
+   "no": "R26BK01877965",
+   "ord": "001",
+   "type": "물품",
+   "title": "앵커사업단 AI기반 교육실습용 크롬북 구매",
+   "org": "송원대학교",
+   "demand": "송원대학교",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-13 16:06:20",
+   "closeDt": "2026-12-18 10:00:00",
+   "budget": 50000000,
+   "estPrice": 45454545,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877965&bidPbancOrd=001",
+   "firstSeen": "2026-12-04",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "교육·연수·행사",
+   "dupIds": [
+    "R26BK01877965-000",
+    "R26BK01877965-001"
+   ],
+   "dups": 2
+  },
   {
    "id": "R26BK01899821-000",
    "no": "R26BK01899821",
@@ -5840,33 +5868,6 @@
    ],
    "kind": "공공기관·출자출연",
    "field": "플랫폼·시스템 구축",
-   "dups": 1
-  },
-  {
-   "id": "R26BK01877965-000",
-   "no": "R26BK01877965",
-   "ord": "000",
-   "type": "물품",
-   "title": "앵커사업단 AI기반 교육실습용 크롬북 구매",
-   "org": "송원대학교",
-   "demand": "송원대학교",
-   "region": "중앙·기타",
-   "noticeDt": "2026-12-03 17:02:19",
-   "closeDt": "2026-12-14 10:00:00",
-   "budget": 50000000,
-   "estPrice": 45454545,
-   "method": "제한경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877965&bidPbancOrd=000",
-   "firstSeen": "2026-12-04",
-   "keywords": [
-    "AI"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01877965-000"
-   ],
-   "kind": "대학·연구기관",
-   "field": "교육·연수·행사",
    "dups": 1
   },
   {
