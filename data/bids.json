@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:58+09:00",
+ "updated": "2026-12-26T10:51+09:00",
  "keywords": [
   "인공지능",
   "AI",
@@ -118,18 +118,69 @@
   "dedup": "공고명(공백 정리·재공고 표시 제거)+수요기관이 같거나 공고번호가 같으면 1건. 낙찰 결과 있는 공고 우선, 없으면 최신 공고일"
  },
  "stats": {
-  "total": 2417,
-  "addedThisRun": 30,
-  "awardsLinked": 12,
+  "total": 2420,
+  "addedThisRun": 3,
+  "awardsLinked": 1,
   "excluded": 0,
-  "beforeDedup": 3752,
-  "afterDedup": 2417
+  "beforeDedup": 3755,
+  "afterDedup": 2420
  },
- "errors": [
-  "공고/용역/RPA/20261222: 요청 실패: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "낙찰/물품/디지털트윈/20261222: 요청 실패: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
- ],
+ "errors": [],
  "items": [
+  {
+   "id": "R26BK01922897-000",
+   "no": "R26BK01922897",
+   "ord": "000",
+   "type": "용역",
+   "title": "2026 GNI AI NEXUS 프로그램 운영 용역",
+   "org": "경상국립대학교",
+   "demand": "경상국립대학교",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-26 09:43:57",
+   "closeDt": "2027-01-06 10:00:00",
+   "budget": 182000000,
+   "estPrice": 165454545,
+   "method": "제한경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922897&bidPbancOrd=000",
+   "firstSeen": "2026-12-26",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "유지보수·운영",
+   "dupIds": [
+    "R26BK01922897-000"
+   ],
+   "dups": 1
+  },
+  {
+   "id": "R26BK01924869-000",
+   "no": "R26BK01924869",
+   "ord": "000",
+   "type": "물품",
+   "title": "AI 추론용 엣지 서버 구매",
+   "org": "주식회사 뉴로다임",
+   "demand": "주식회사 뉴로다임",
+   "region": "중앙·기타",
+   "noticeDt": "2026-12-25 14:48:21",
+   "closeDt": "2026-12-31 10:00:00",
+   "budget": 89760000,
+   "estPrice": 81600000,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924869&bidPbancOrd=000",
+   "firstSeen": "2026-12-26",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "기타",
+   "field": "장비·물품 구매",
+   "dupIds": [
+    "R26BK01924869-000"
+   ],
+   "dups": 1
+  },
   {
    "id": "R26BK01924838-000",
    "no": "R26BK01924838",
@@ -151,13 +202,13 @@
     "챗봇"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "챗봇·민원상담",
    "dupIds": [
     "R26BK01924838-000",
     "R26BK01924839-000",
     "R26BK01924839-001"
    ],
+   "kind": "대학·연구기관",
+   "field": "챗봇·민원상담",
    "dups": 3
   },
   {
@@ -180,10 +231,37 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "교육·연수·행사",
    "dupIds": [
     "R26BK01922822-000"
+   ],
+   "kind": "대학·연구기관",
+   "field": "교육·연수·행사",
+   "dups": 1
+  },
+  {
+   "id": "R26BK01924309-000",
+   "no": "R26BK01924309",
+   "ord": "000",
+   "type": "용역",
+   "title": "2027년도 RPA 업무자동화 시스템 기술지원 용역",
+   "org": "인천국제공항공사",
+   "demand": "인천국제공항공사",
+   "region": "인천",
+   "noticeDt": "2026-12-24 17:48:03",
+   "closeDt": "2026-12-28 14:00:00",
+   "budget": 148390000,
+   "estPrice": 134900000,
+   "method": "수의계약",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924309&bidPbancOrd=000",
+   "firstSeen": "2026-12-26",
+   "keywords": [
+    "RPA"
+   ],
+   "award": null,
+   "kind": "공공기관·출자출연",
+   "field": "RPA·업무자동화",
+   "dupIds": [
+    "R26BK01924309-000"
    ],
    "dups": 1
   },
@@ -207,11 +285,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "장비·물품 구매",
    "dupIds": [
     "R26BK01924662-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "장비·물품 구매",
    "dups": 1
   },
   {
@@ -235,11 +313,11 @@
     "생성형"
    ],
    "award": null,
-   "kind": "지자체",
-   "field": "생성형AI·LLM",
    "dupIds": [
     "R26BK01924654-000"
    ],
+   "kind": "지자체",
+   "field": "생성형AI·LLM",
    "dups": 1
   },
   {
@@ -262,13 +340,13 @@
     "AI"
    ],
    "award": null,
-   "kind": "공공기관·출자출연",
-   "field": "유지보수·운영",
    "dupIds": [
     "R26BK01820030-000",
     "R26BK01876372-000",
     "R26BK01921252-000"
    ],
+   "kind": "공공기관·출자출연",
+   "field": "유지보수·운영",
    "dups": 3
   },
   {
@@ -291,11 +369,11 @@
     "인공지능"
    ],
    "award": null,
-   "kind": "지자체",
-   "field": "영상·CCTV 분석",
    "dupIds": [
     "R26BK01924356-000"
    ],
+   "kind": "지자체",
+   "field": "영상·CCTV 분석",
    "dups": 1
   },
   {
@@ -318,11 +396,11 @@
     "빅데이터"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "유지보수·운영",
    "dupIds": [
     "R26BK01924564-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "유지보수·운영",
    "dups": 1
   },
   {
@@ -345,11 +423,11 @@
     "빅데이터"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "감리·컨설팅·연구",
    "dupIds": [
     "R26BK01924544-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "감리·컨설팅·연구",
    "dups": 1
   },
   {
@@ -372,12 +450,12 @@
     "AI"
    ],
    "award": null,
-   "kind": "공공기관·출자출연",
-   "field": "기타",
    "dupIds": [
     "R26BK01900834-000",
     "R26BK01922492-000"
    ],
+   "kind": "공공기관·출자출연",
+   "field": "기타",
    "dups": 2
   },
   {
@@ -400,12 +478,12 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "장비·물품 구매",
    "dupIds": [
     "R26BK01906550-000",
     "R26BK01924488-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "장비·물품 구매",
    "dups": 2
   },
   {
@@ -428,8 +506,6 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "장비·물품 구매",
    "dupIds": [
     "R26BK01876183-000",
     "R26BK01876183-001",
@@ -439,6 +515,8 @@
     "R26BK01909879-000",
     "R26BK01924464-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "장비·물품 구매",
    "dups": 7
   },
   {
@@ -461,11 +539,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "공공기관·출자출연",
-   "field": "감리·컨설팅·연구",
    "dupIds": [
     "R26BK01923073-000"
    ],
+   "kind": "공공기관·출자출연",
+   "field": "감리·컨설팅·연구",
    "dups": 1
   },
   {
@@ -488,11 +566,11 @@
     "빅데이터"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "데이터·빅데이터",
    "dupIds": [
     "R26BK01924426-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "데이터·빅데이터",
    "dups": 1
   },
   {
@@ -515,11 +593,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "교육청·학교",
-   "field": "교육·연수·행사",
    "dupIds": [
     "R26BK01923220-000"
    ],
+   "kind": "교육청·학교",
+   "field": "교육·연수·행사",
    "dups": 1
   },
   {
@@ -542,8 +620,6 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "플랫폼·시스템 구축",
    "dupIds": [
     "R26BK01910908-000",
     "R26BK01910908-001",
@@ -551,6 +627,8 @@
     "R26BK01913493-001",
     "R26BK01924024-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "플랫폼·시스템 구축",
    "dups": 5
   },
   {
@@ -573,11 +651,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "교육·연수·행사",
    "dupIds": [
     "R26BK01924185-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "교육·연수·행사",
    "dups": 1
   },
   {
@@ -600,11 +678,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "공공기관·출자출연",
-   "field": "교육·연수·행사",
    "dupIds": [
     "R26BK01921457-000"
    ],
+   "kind": "공공기관·출자출연",
+   "field": "교육·연수·행사",
    "dups": 1
   },
   {
@@ -627,12 +705,12 @@
     "AI"
    ],
    "award": null,
-   "kind": "공공기관·출자출연",
-   "field": "기타",
    "dupIds": [
     "R26BK01910478-000",
     "R26BK01924228-000"
    ],
+   "kind": "공공기관·출자출연",
+   "field": "기타",
    "dups": 2
   },
   {
@@ -655,13 +733,13 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "유지보수·운영",
    "dupIds": [
     "R26BK01910577-000",
     "R26BK01910577-001",
     "R26BK01924109-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "유지보수·운영",
    "dups": 3
   },
   {
@@ -684,11 +762,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "교육·연수·행사",
    "dupIds": [
     "R26BK01924052-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "교육·연수·행사",
    "dups": 1
   },
   {
@@ -712,11 +790,11 @@
     "생성형"
    ],
    "award": null,
-   "kind": "지자체",
-   "field": "생성형AI·LLM",
    "dupIds": [
     "R26BK01923273-000"
    ],
+   "kind": "지자체",
+   "field": "생성형AI·LLM",
    "dups": 1
   },
   {
@@ -739,11 +817,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "교육·연수·행사",
    "dupIds": [
     "R26BK01923907-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "교육·연수·행사",
    "dups": 1
   },
   {
@@ -766,11 +844,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "공공기관·출자출연",
-   "field": "플랫폼·시스템 구축",
    "dupIds": [
     "R26BK01923634-000"
    ],
+   "kind": "공공기관·출자출연",
+   "field": "플랫폼·시스템 구축",
    "dups": 1
   },
   {
@@ -793,12 +871,12 @@
     "AI"
    ],
    "award": null,
-   "kind": "공공기관·출자출연",
-   "field": "감리·컨설팅·연구",
    "dupIds": [
     "R26BK01919384-000",
     "R26BK01919384-001"
    ],
+   "kind": "공공기관·출자출연",
+   "field": "감리·컨설팅·연구",
    "dups": 2
   },
   {
@@ -821,11 +899,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "장비·물품 구매",
    "dupIds": [
     "R26BK01923835-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "장비·물품 구매",
    "dups": 1
   },
   {
@@ -854,11 +932,11 @@
     "rate": 95.238,
     "openDt": "2026-12-24 15:34:24"
    },
-   "kind": "대학·연구기관",
-   "field": "디지털트윈",
    "dupIds": [
     "R26BK01923851-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "디지털트윈",
    "dups": 1
   },
   {
@@ -881,12 +959,12 @@
     "AI"
    ],
    "award": null,
-   "kind": "교육청·학교",
-   "field": "교육·연수·행사",
    "dupIds": [
     "R26BK01896991-000",
     "R26BK01922147-000"
    ],
+   "kind": "교육청·학교",
+   "field": "교육·연수·행사",
    "dups": 2
   },
   {
@@ -909,11 +987,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "기타",
-   "field": "단가계약(통계제외)",
    "dupIds": [
     "R26BK01922090-000"
    ],
+   "kind": "기타",
+   "field": "단가계약(통계제외)",
    "dups": 1
   },
   {
@@ -3471,7 +3549,13 @@
    "keywords": [
     "AI"
    ],
-   "award": null,
+   "award": {
+    "winner": "주식회사 아이지",
+    "bizno": "2158723455",
+    "amount": 3920000000,
+    "rate": 98.091,
+    "openDt": "2026-12-25 13:55:25"
+   },
    "dupIds": [
     "R26BK01883331-000",
     "R26BK01883331-001",
