@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:51+09:00",
+ "updated": "2026-12-27T10:05+09:00",
  "keywords": [
   "인공지능",
   "AI",
@@ -119,14 +119,43 @@
  },
  "stats": {
   "total": 2420,
-  "addedThisRun": 3,
-  "awardsLinked": 1,
+  "addedThisRun": 2,
+  "awardsLinked": 0,
   "excluded": 0,
-  "beforeDedup": 3755,
+  "beforeDedup": 3757,
   "afterDedup": 2420
  },
  "errors": [],
  "items": [
+  {
+   "id": "R26BK01924925-001",
+   "no": "R26BK01924925",
+   "ord": "001",
+   "type": "용역",
+   "title": "2026학년도 AI 데이터 뱅크 기반 통합 AID 플랫폼 구축",
+   "org": "충북보건과학대학교 산학협력단",
+   "demand": "충북보건과학대학교 산학협력단",
+   "region": "충북",
+   "noticeDt": "2026-12-26 11:14:13",
+   "closeDt": "2027-01-12 14:00:00",
+   "budget": 43000000,
+   "estPrice": 39090909,
+   "method": "일반경쟁",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924925&bidPbancOrd=001",
+   "firstSeen": "2026-12-08",
+   "keywords": [
+    "AI"
+   ],
+   "award": null,
+   "kind": "대학·연구기관",
+   "field": "데이터·빅데이터",
+   "dupIds": [
+    "R26BK01887065-000",
+    "R26BK01924925-000",
+    "R26BK01924925-001"
+   ],
+   "dups": 3
+  },
   {
    "id": "R26BK01922897-000",
    "no": "R26BK01922897",
@@ -147,11 +176,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "대학·연구기관",
-   "field": "유지보수·운영",
    "dupIds": [
     "R26BK01922897-000"
    ],
+   "kind": "대학·연구기관",
+   "field": "유지보수·운영",
    "dups": 1
   },
   {
@@ -174,11 +203,11 @@
     "AI"
    ],
    "award": null,
-   "kind": "기타",
-   "field": "장비·물품 구매",
    "dupIds": [
     "R26BK01924869-000"
    ],
+   "kind": "기타",
+   "field": "장비·물품 구매",
    "dups": 1
   },
   {
@@ -258,11 +287,11 @@
     "RPA"
    ],
    "award": null,
-   "kind": "공공기관·출자출연",
-   "field": "RPA·업무자동화",
    "dupIds": [
     "R26BK01924309-000"
    ],
+   "kind": "공공기관·출자출연",
+   "field": "RPA·업무자동화",
    "dups": 1
   },
   {
@@ -10595,33 +10624,6 @@
    ],
    "kind": "대학·연구기관",
    "field": "교육·연수·행사",
-   "dups": 1
-  },
-  {
-   "id": "R26BK01887065-000",
-   "no": "R26BK01887065",
-   "ord": "000",
-   "type": "용역",
-   "title": "2026학년도 AI 데이터 뱅크 기반 통합 AID 플랫폼 구축",
-   "org": "충북보건과학대학교 산학협력단",
-   "demand": "충북보건과학대학교 산학협력단",
-   "region": "충북",
-   "noticeDt": "2026-12-08 10:04:11",
-   "closeDt": "2026-12-22 12:00:00",
-   "budget": 43000000,
-   "estPrice": 39090909,
-   "method": "일반경쟁",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01887065&bidPbancOrd=000",
-   "firstSeen": "2026-12-08",
-   "keywords": [
-    "AI"
-   ],
-   "award": null,
-   "dupIds": [
-    "R26BK01887065-000"
-   ],
-   "kind": "대학·연구기관",
-   "field": "데이터·빅데이터",
    "dups": 1
   },
   {
